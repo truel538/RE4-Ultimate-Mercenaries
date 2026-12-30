@@ -1,0 +1,79 @@
+name: "Reportar un error (español)"
+description: "Algo no funciona como debería"
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Gracias por avisar. Antes de empezar, comprueba que tienes la versión **1.0.6** del juego y **re4_tweaks** instalado (el HD Project ya lo trae)."
+  - type: dropdown
+    id: juego
+    attributes:
+      label: "¿Qué juego usas?"
+      options:
+        - "Juego original + re4_tweaks"
+        - "RE4 HD Project 1.1"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versión del mod"
+      description: "Está arriba, en el launcher. Por ejemplo: 1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: donde
+    attributes:
+      label: "¿Dónde pasa?"
+      options:
+        - "Los Mercenarios"
+        - "Competencia"
+        - "Carrera armamentística"
+        - "Desafío"
+        - "Debes morir"
+        - "Menús"
+        - "Modo foto"
+        - "Launcher"
+        - "Creador de personajes"
+        - "Creador de mapas"
+        - "Otro"
+    validations:
+      required: true
+  - type: input
+    id: mapa
+    attributes:
+      label: "Mapa"
+      description: "Por ejemplo: La cabaña. Si lo hiciste tú, dilo."
+  - type: input
+    id: personaje
+    attributes:
+      label: "Personaje"
+      description: "Por ejemplo: Leon. Si lo hiciste tú, dilo."
+  - type: textarea
+    id: que
+    attributes:
+      label: "¿Qué pasó y qué esperabas?"
+      description: "Cuenta los pasos, para intentar que pase también acá."
+    validations:
+      required: true
+  - type: dropdown
+    id: cuanto
+    attributes:
+      label: "¿Cada cuánto pasa?"
+      options:
+        - "Siempre"
+        - "A veces"
+        - "Una sola vez"
+    validations:
+      required: true
+  - type: textarea
+    id: registro
+    attributes:
+      label: "Registro e imágenes"
+      description: "Launcher, pestaña Juego, Registro de la última partida. Arrastra ese archivo acá, con imágenes o un video si puedes. Guárdalo antes de volver a jugar, porque cada partida lo reemplaza."
+  - type: input
+    id: mods
+    attributes:
+      label: "Otros mods instalados"
+      description: "Déjalo vacío si no tienes."

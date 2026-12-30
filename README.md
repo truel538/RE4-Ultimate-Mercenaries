@@ -56,7 +56,7 @@ The result is `salida/RE4 Ultimate Mercenaries`. The argument is a folder made w
 
 ## Reporting a problem
 
-Launcher, **Game** tab, **Log of the last session**. Attach that file and say whether you use the original game or the HD Project.
+Fill in the [bug report](https://github.com/truel538/RE4-Ultimate-Mercenaries/issues/new/choose). Attach the log: launcher, **Game** tab, **Log of the last session**.
 
 ## Credits
 

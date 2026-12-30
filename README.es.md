@@ -54,7 +54,7 @@ El resultado queda en `salida/RE4 Ultimate Mercenaries`. El parámetro es una ca
 
 ## Avisar de un problema
 
-Launcher, pestaña **Juego**, **Registro de la última partida**. Adjunta ese archivo y di si usas el juego original o el HD Project.
+Completa el [formulario de errores](https://github.com/truel538/RE4-Ultimate-Mercenaries/issues/new/choose). Adjunta el registro: launcher, pestaña **Juego**, **Registro de la última partida**.
 
 ## Créditos
 

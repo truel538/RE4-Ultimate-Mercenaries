@@ -1,0 +1,79 @@
+name: "Bug report (English)"
+description: "Something does not work as it should"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting. Before you start, check that you have game version **1.0.6** and **re4_tweaks** installed (the HD Project already includes it)."
+  - type: dropdown
+    id: game
+    attributes:
+      label: "Which game do you use?"
+      options:
+        - "Original game + re4_tweaks"
+        - "RE4 HD Project 1.1"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Mod version"
+      description: "Shown at the top of the launcher. For example: 1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where does it happen?"
+      options:
+        - "The Mercenaries"
+        - "Competition"
+        - "Weapon Race"
+        - "Challenge"
+        - "You Must Die"
+        - "Menus"
+        - "Photo mode"
+        - "Launcher"
+        - "Character creator"
+        - "Map creator"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: map
+    attributes:
+      label: "Map"
+      description: "For example: The cabin. If it is one you made, say so."
+  - type: input
+    id: character
+    attributes:
+      label: "Character"
+      description: "For example: Leon. If it is one you made, say so."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened, and what did you expect?"
+      description: "Tell the steps, so I can try to make it happen too."
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: "How often?"
+      options:
+        - "Always"
+        - "Sometimes"
+        - "Only once"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "Log and pictures"
+      description: "Launcher, Game tab, Log of the last session. Drag that file here, with pictures or a video if you can. Get the log before playing again, because each session replaces it."
+  - type: input
+    id: mods
+    attributes:
+      label: "Other mods installed"
+      description: "Leave it empty if there are none."
