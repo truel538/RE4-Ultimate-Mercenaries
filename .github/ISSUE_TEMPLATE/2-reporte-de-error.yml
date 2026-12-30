@@ -54,7 +54,7 @@ body:
     id: que
     attributes:
       label: "¿Qué pasó y qué esperabas?"
-      description: "Cuenta los pasos, para intentar que pase también acá."
+      description: "Cuenta los pasos para que el error se pueda repetir."
     validations:
       required: true
   - type: dropdown
@@ -71,7 +71,7 @@ body:
     id: registro
     attributes:
       label: "Registro e imágenes"
-      description: "Launcher, pestaña Juego, Registro de la última partida. Arrastra ese archivo acá, con imágenes o un video si puedes. Guárdalo antes de volver a jugar, porque cada partida lo reemplaza."
+      description: "Launcher, pestaña Juego, Registro de la última partida. Arrastra ese archivo aquí, con imágenes o un video si puedes. Guárdalo antes de volver a jugar, porque cada partida lo reemplaza."
   - type: input
     id: mods
     attributes:

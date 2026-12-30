@@ -54,7 +54,7 @@ body:
     id: what
     attributes:
       label: "What happened, and what did you expect?"
-      description: "Tell the steps, so I can try to make it happen too."
+      description: "List the steps, so the problem can be reproduced."
     validations:
       required: true
   - type: dropdown
