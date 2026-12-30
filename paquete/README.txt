@@ -4,8 +4,9 @@ REQUIREMENTS
 1. Resident Evil 4 (2005) on Steam, version 1.0.6. The launcher shows your version in the Game tab. It does not work with 1.1.0.
 2. re4_tweaks: https://github.com/nipkownix/re4_tweaks
    If you use the RE4 HD Project 1.1, you already have it.
-3. 64-bit Windows 10 or 11.
-4. The story completed, so The Mercenaries is unlocked.
+3. The 4GB patch on bio4.exe, so the game can use more memory. If re4_tweaks offers to apply it, accept.
+4. 64-bit Windows 10 or 11.
+5. The story completed, so The Mercenaries is unlocked.
 
 HOW TO INSTALL
 1. Extract the whole folder anywhere you like, for example C:\Games. Do not put it inside the game folder.

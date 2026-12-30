@@ -17,6 +17,7 @@ Un mod hecho por fans para **Los Mercenarios** de Resident Evil 4 (2005, Steam).
 
 - Resident Evil 4 (2005) de Steam, **versión 1.0.6** (con la 1.1.0 no funciona)
 - [re4_tweaks](https://github.com/nipkownix/re4_tweaks) (el HD Project ya lo trae)
+- El **parche de 4 GB** en `bio4.exe`, para que el juego pueda usar más memoria. Si re4_tweaks ofrece aplicarlo, acéptalo
 - Windows 10 u 11 de 64 bits
 - La historia terminada, para que aparezca Los Mercenarios
 

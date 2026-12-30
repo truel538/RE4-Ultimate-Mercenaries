@@ -17,6 +17,7 @@ A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds
 
 - Resident Evil 4 (2005) on Steam, **version 1.0.6** (1.1.0 is not supported)
 - [re4_tweaks](https://github.com/nipkownix/re4_tweaks) (already part of the HD Project)
+- The **4GB patch** on `bio4.exe`, so the game can use more memory. If re4_tweaks offers to apply it, accept
 - 64-bit Windows 10 or 11
 - The story completed, so The Mercenaries is unlocked
 
