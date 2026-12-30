@@ -1,0 +1,210 @@
+# Mensajes del programa (creador.py, mapas.py y zonas) en ingles. %s y %d son partes que cambian; a la derecha van como {1}, {2}...
+Leon con chaqueta ||| Leon with jacket
+Leon sin chaqueta ||| Leon without jacket
+Leon sin chaqueta (2) ||| Leon without jacket (2)
+Leon policía (Especial 1) ||| Leon R.P.D. (Special 1)
+Leon mafioso (Especial 2) ||| Leon Mafia (Special 2)
+Ada de Mercenarios ||| Ada from The Mercenaries
+Ada con vestido ||| Ada with dress
+Ada de Separate Ways ||| Ada from Separate Ways
+Modelo ||| Model
+Carpeta ||| Folder
+%s · reemplaza a %s ||| {1} · replaces {2}
+no está ||| not found
+no permitido ||| not allowed
+Personaje no válido. ||| Invalid character.
+Ese personaje ya no está. ||| That character is no longer there.
+Pon un nombre con letras o números. ||| Type a name with letters or numbers.
+Ya hay un personaje que se llama %s. Usan el nombre para guardar los récords, así que tiene que ser distinto. ||| There's already a character called {1}. The name is used to save records, so it has to be different.
+Ya existe una carpeta con ese nombre. ||| A folder with that name already exists.
+No se pudo eliminar porque alguno de sus archivos está abierto. Cierra el juego y prueba de nuevo. ||| It couldn't be deleted because one of its files is open. Close the game and try again.
+El archivo tiene contraseña. Descomprímelo y suelta la carpeta. ||| The file has a password. Extract it yourself and drop the folder.
+No se pudo abrir ese archivo con lo que hay en esta PC. Descomprímelo (clic derecho, Extraer) y suelta aquí la carpeta, o instala 7-Zip, que es gratis. ||| That file couldn't be opened with what's on this PC. Extract it yourself (right click, Extract) and drop the folder here, or install 7-Zip, which is free.
+Dentro de ese archivo hay otro comprimido. Descomprímelo y elige el de dentro. ||| There's another archive inside that file. Extract it and choose the one inside.
+Ese mod es para la versión vieja de 2007 (Ubisoft). Busca uno que diga UHD o 2014. ||| That mod is for the old 2007 version (Ubisoft). Look for one that says UHD or 2014.
+Ese mod es para el Resident Evil 4 Remake. Busca uno de Resident Evil 4 (2005), Ultimate HD Edition. ||| That mod is for the Resident Evil 4 Remake. Look for one for Resident Evil 4 (2005), Ultimate HD Edition.
+Ese modelo reemplaza a Ashley, y Ashley no tiene los movimientos para Mercenarios. Busca uno que reemplace a Leon, Ada, HUNK, Krauser o Wesker. ||| That model replaces Ashley, and Ashley doesn't have the movements for The Mercenaries. Look for one that replaces Leon, Ada, HUNK, Krauser or Wesker.
+No se encontró ningún modelo de jugador ahí dentro. Tiene que traer un archivo que se llame algo como Em\pl00.udas. ||| No player model was found in there. It must contain a file named something like Em\pl00.udas.
+Esa versión ya no está. Vuelve a elegir el archivo. ||| That version is no longer there. Choose the file again.
+Los archivos de ese modelo ya no están. Vuelve a elegir el archivo. ||| The files of that model are gone. Choose the file again.
+Solo trae texturas: usa el cuerpo de %s con otra ropa. ||| It only has textures: it uses the body of {1} with other clothes.
+No trae las texturas. En el juego se puede ver con los colores cambiados; comprueba si en la página hay otra descarga. ||| It doesn't include its textures. It may show wrong colors in game; check whether the page has another download.
+%s no tiene nada en el maletín. ||| {1} has nothing in the case.
+el retrato ||| the portrait
+el icono ||| the icon
+el retrato y el icono ||| the portrait and the icon
+A %s le falta %s: se ve la foto del personaje original. ||| {1} is missing {2}: the original character's picture is shown.
+El juego está abierto. Ciérralo y vuelve a compilar. ||| The game is running. Close it and build again.
+Ultimate Mercenaries no encuentra el juego en su carpeta de Steam. ||| Ultimate Mercenaries can't find the game in its Steam folder.
+Windows no dejó copiar los archivos al juego. Cierra el launcher y ábrelo como administrador. ||| Windows didn't allow copying the files to the game. Close the launcher and run it as administrator.
+Se cortó la copia. Prueba de nuevo. ||| The copy was interrupted. Try again.
+Pedido no válido. ||| Invalid request.
+Archivo no válido. ||| Invalid file.
+Windows no permitió escribir ese archivo. Comprueba que no esté abierto en otro programa. ||| Windows didn't allow writing that file. Make sure it isn't open in another program.
+Algo falló: %s ||| Something went wrong: {1}
+Ultimate Mercenaries no encuentra el juego instalado. Es necesario para convertir el modelo. ||| Ultimate Mercenaries can't find the installed game. It's needed to convert the model.
+Solo se puede con los modelos convertidos aquí. ||| This only works with models converted here.
+No se pudo guardar. Prueba de nuevo. ||| It couldn't be saved. Try again.
+No se encuentra el archivo original de este modelo. ||| The original file of this model couldn't be found.
+Ese archivo ya no está. Vuelve a soltar el modelo. ||| That file is no longer there. Drop the model again.
+# ---- mapas
+Mapa no válido. ||| Invalid map.
+Ese mapa ya no está. ||| That map is no longer there.
+especial: vehículo ||| special: vehicle
+%s · %d m² ||| {1} · {2} m²
+Muy grande ||| Very large
+Grande ||| Large
+Mediana ||| Medium
+Pequeña ||| Small
+Muy pequeña ||| Very small
+Ultimate Mercenaries no encuentra el juego instalado y necesita sus zonas. Abre el creador desde el launcher y revisa la pestaña Juego. ||| Ultimate Mercenaries can't find the installed game, and its areas are needed. Open the creator from the launcher and check the Game tab.
+Esa zona no es conocida. ||| Unknown area.
+Ese archivo no está en el juego. ||| That file isn't in the game.
+Falta preparar la zona. Vuelve a abrirla. ||| The area isn't ready yet. Open it again.
+Ese mapa es de una zona desconocida. ||| That map belongs to an unknown area.
+Ya hay un mapa que se llama %s. ||| There's already a map called {1}.
+Ultimate Mercenaries no encuentra el juego instalado. ||| Ultimate Mercenaries can't find the installed game.
+Ya hay 60 mapas, que es el máximo. ||| There are already 60 maps, which is the maximum.
+Ultimate Mercenaries no encuentra el juego instalado. Revisa la pestaña Juego del launcher. ||| Ultimate Mercenaries can't find the installed game. Check the Game tab in the launcher.
+Ese mapa está guardado aparte. Primero vuelve a ponerlo. ||| That map is stored separately. Put it back first.
+Elige un personaje. ||| Choose a character.
+El juego ya está abierto. Ciérralo y vuelve a pulsar Probar. ||| The game is already running. Close it and click Test again.
+El mod todavía no está en el juego. Pulsa Jugar una vez en el launcher y vuelve. ||| The mod isn't in the game yet. Click Play once in the launcher and come back.
+Windows no permitió copiar el mapa al juego. Abre el launcher como administrador y prueba de nuevo. ||| Windows didn't allow copying the map to the game. Run the launcher as administrator and try again.
+Esa zona tiene algo inesperado y no se pudo abrir. Prueba con otra. ||| That area has something unexpected and couldn't be opened. Try another one.
+La lista de enemigos del juego no es la esperada. ||| The game's enemy list isn't the expected one.
+En esta zona no caben tantas paredes. ||| That many walls don't fit in this area.
+El personaje no tiene piso donde empezar. ||| The character has no floor to start on.
+En esta zona no se encontró dónde empezar. ||| No place to start was found in this area.
+Elige al menos un tipo de enemigo. ||| Choose at least one type of enemy.
+El personaje empieza donde no hay piso. ||| The character starts where there's no floor.
+Pon al menos un lugar de donde salgan enemigos. ||| Add at least one spot for enemies to come out of.
+Son demasiados tipos de enemigos juntos: no caben en la memoria del juego. Quita alguno. ||| Too many enemy types together: they don't fit in the game's memory. Remove one.
+No hay ningún reloj: la partida dura los 2 minutos del comienzo. ||| There are no time bonuses: the match lasts the 2 minutes you start with.
+Hay demasiados objetos en el mapa. Quita alguno. ||| There are too many items on the map. Remove one.
+Hay enemigos demasiado lejos del centro de la zona. ||| There are enemies too far from the center of the area.
+Los lugares de enemigos son todos de tipos que no elegiste. ||| The enemy spots are all of types you didn't choose.
+Algunos enemigos pueden quedar sin su sonido especial, como la motosierra. ||| Some enemies may be missing their special sound, like the chainsaw.
+# ---- zonas
+Pueblo ||| Village
+Castillo ||| Castle
+Isla ||| Island
+Bosque del comienzo ||| Opening forest
+Pasadizo subterráneo ||| Underground passage
+Granja ||| Farm
+Cantera ||| Quarry
+Casa del alcalde ||| Chief's house
+Casa vieja ||| Old house
+Planta de agua ||| Waterworks
+Cementerio e iglesia ||| Graveyard and church
+Coliseo ||| El Gigante's arena
+Pantano ||| Swamp
+Lago ||| Lake
+Cascada (noche) ||| Waterfall (night)
+Puesto del mercader (noche) ||| Merchant's stall (night)
+Canal (noche) ||| Canal (night)
+Teleférico (noche) ||| Cable car (night)
+Pueblo (noche) ||| Village (night)
+Pasadizo subterráneo (noche) ||| Underground passage (night)
+Granja (noche) ||| Farm (night)
+Interior de la iglesia (noche) ||| Inside the church (night)
+Cementerio e iglesia (noche) ||| Graveyard and church (night)
+Coliseo (noche) ||| El Gigante's arena (night)
+Pantano (noche) ||| Swamp (night)
+Lago (noche) ||| Lake (night)
+Cabaña ||| Cabin
+Bifurcación, puesto de control (noche) ||| Fork, checkpoint (night)
+Bifurcación, camino largo (noche) ||| Fork, long road (night)
+Granero de Méndez ||| Mendez's barn
+Camino al castillo ||| Road to the castle
+Salón del garrador ||| Garrador's hall
+Camino de las catapultas ||| Catapult road
+Puerta del castillo ||| Castle gate
+Corredor principal ||| Main corridor
+Prisión del castillo ||| Castle prison
+Salón principal ||| Main hall
+Barracas ||| Barracks
+Sala del agua ||| Water hall
+Sala de recepción ||| Reception hall
+Pasillo ||| Hallway
+Laberinto ||| Hedge maze
+Galería ||| Gallery
+Habitaciones del mayordomo ||| Butler's quarters
+Cuarto libre ||| Spare room
+Segunda galería ||| Second gallery
+Sala del tranvía ||| Tram hall
+Salón principal, parte 2 ||| Main hall, part 2
+Armería ||| Armory
+Nido de novistadores ||| Novistador hive
+Torre del reloj, exterior ||| Clock tower, outside
+Sala del piso falso ||| Trapdoor room
+Sala de las armaduras ||| Armor room
+Torre del reloj, interior ||| Clock tower, inside
+Sala del guardián ||| Guard's room
+Segundo tranvía ||| Second tram
+Mazmorra ||| Dungeon
+Vagonetas de la mina ||| Mine carts
+Barranco de novistadores ||| Novistador ravine
+Zona del mercader ||| Merchant's area
+Pelea con Verdugo ||| Verdugo fight
+Sala de los dragones ||| Dragon room
+Pozo de la mina ||| Mine shaft
+Fundición de los dos gigantes ||| Foundry of the two Gigantes
+Ruinas ||| Ruins
+Catedral subterránea ||| Underground cathedral
+Torre de Salazar ||| Salazar's tower
+Pelea con Salazar ||| Salazar fight
+Foso de las púas ||| Spike pit
+Exterior de la torre ||| Outside the tower
+Llegada a la isla ||| Arrival on the island
+Entrada de la isla ||| Island entrance
+Cocina de la prisión ||| Prison kitchen
+Sótano ||| Basement
+Vestuarios ||| Locker rooms
+Pasillo principal de la isla ||| Island main hallway
+Quirófano ||| Operating room
+Cámara fría ||| Freezer
+Laboratorio y oficina ||| Lab and office
+Torre de comunicaciones ||| Communications tower
+Sala de la basura ||| Waste disposal room
+Sala eléctrica ||| Electrical room
+Zona de empleados ||| Staff area
+Sala de lectura ||| Reading room
+Camión ||| Truck
+Fondo del basurero ||| Bottom of the dump
+Sistema de refrigeración ||| Cooling system
+Después del camión ||| After the truck
+Capilla de la isla ||| Island chapel
+Pelea a cuchillo con Krauser ||| Knife fight with Krauser
+Sala de los láseres ||| Laser room
+Entrada de la cueva ||| Cave entrance
+Ruinas de Krauser ||| Krauser's ruins
+Paso intermedio ||| Passage
+Complejo militar ||| Military complex
+Zona del helicóptero de Mike ||| Mike's helicopter area
+Prisión de la isla ||| Island prison
+Patio ||| Courtyard
+Silla de Ashley ||| Ashley's chair
+Silla de Leon ||| Leon's chair
+Último mercader ||| Last merchant
+Pelea con Saddler ||| Saddler fight
+Moto de agua ||| Jet ski
+ copia |||  copy
+Este mapa todavía no está preparado. Abre el launcher y espera a que termine. ||| This map is not ready yet. Open the launcher and wait for it to finish.
+Falta el archivo del mod (X3DAudio1_7.dll). Tiene que estar en la carpeta instalar. ||| The mod file (X3DAudio1_7.dll) is missing. It must be in the "instalar" folder.
+Ya hay otro mod con el archivo X3DAudio1_7.dll. Se deja como está. ||| Another mod already uses the file X3DAudio1_7.dll. It was left as is.
+Este mapa ya viene con Ultimate Mercenaries y no hace falta exportarlo. Si quieres compartirlo con cambios, edítalo y guárdalo primero. ||| This map already comes with Ultimate Mercenaries, so there is no need to export it. To share it with changes, edit it and save it first.
+Ese archivo es demasiado grande. ||| That file is too big.
+Ese archivo no sirve. Tiene que ser un ZIP exportado desde el creador de Ultimate Mercenaries. ||| That file can't be used. It must be a ZIP exported from the Ultimate Mercenaries creator.
+Ese archivo se hizo con una versión más nueva de Ultimate Mercenaries. Actualiza el mod para importarlo. ||| That file was made with a newer version of Ultimate Mercenaries. Update the mod to import it.
+Ese archivo es de un mapa. Se importa desde el creador de mapas. ||| That file is a map. Import it from the map creator.
+Ese archivo es de un personaje. Se importa desde el creador de personajes. ||| That file is a character. Import it from the character creator.
+Ese mapa tiene algo mal y no se pudo leer. ||| Something is wrong with that map and it couldn't be read.
+A ese personaje le falta su ficha (personaje.ini). ||| That character is missing its info file (personaje.ini).
+El archivo %s está dañado. ||| The file {1} is damaged.
+Ese archivo ya no está. Vuelve a exportarlo. ||| That file is gone. Export it again.
+A la carpeta del juego le falta el archivo %s, que es necesario para convertir el modelo. Comprueba que la instalación esté completa. ||| The game folder is missing the file {1}, which is needed to convert the model. Check that the installation is complete.
+Falta el launcher (RE4 Ultimate Mercenaries.exe). Tiene que estar en la carpeta del mod. ||| The launcher (RE4 Ultimate Mercenaries.exe) is missing. It has to be in the mod's folder.
+No se pudo preparar el mapa para tu juego. Pulsa Jugar en el launcher y elige el mapa ahí. ||| The map couldn't be prepared for your game. Click Play in the launcher and choose the map there.
+No se pudo preparar el mapa: los archivos del juego no son los esperados. ||| The map couldn't be prepared: the game files aren't the expected ones.
+Patrulla con los dos policías ||| Police car with the two officers

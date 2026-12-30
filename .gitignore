@@ -1,0 +1,22 @@
+# build
+build/
+salida/
+creador/web/en/
+__pycache__/
+*.pyc
+# never: game files and whatever is made from them / nunca: archivos del juego y lo que sale de ellos
+*.udas
+*.das
+*.esl
+*.xwb
+*.xsb
+*.pack
+*.yz2
+*.lfs
+*.dds
+creador/_*/
+creador/python/
+personajes/_comun/ada/
+personajes/[0-9]*/
+launcher_mapas.dat
+launcher.ini

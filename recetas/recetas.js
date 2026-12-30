@@ -1,0 +1,35 @@
+// Arma receta.bin de cada mapa: con que partes del juego original se hace cada archivo, y lo poco que es propio.
+// Uso: node recetas.js BIO4_original BIO4_con_el_HD carpeta_de_mapas [carpeta_de_salida]. El launcher hace el camino inverso (receta.h)
+const fs=require('fs'),path=require('path');require(path.join(__dirname,'..','creador','web','conversor.js'));
+// Con el HD Project, una parte copiada tal cual sale de sus archivos. Para las que tienen cambios propios va una segunda version, hecha sobre las del HD
+const [,,J,JH,M,S]=process.argv,fnv=(b,h=2166136261)=>{for(let i=0;i<b.length;i++)h=Math.imul(h^b[i],16777619);return h>>>0};
+const lee=(r,B=J)=>{for(const x of ['','.lfs']){const p=path.join(B,r+x);if(fs.existsSync(p))return Buffer.from(Conv.lfs(new Uint8Array(fs.readFileSync(p))))}if(B===JH)return lee(r);throw Error('falta '+r)};
+function udas(d){const ini=d.readUInt32LE(0x2C),tam=d.readUInt32LE(0x24),c=d.readUInt32LE(ini),of=[];for(let i=0;i<c;i++)of.push(d.readUInt32LE(ini+16+4*i));const s=d.readUInt32LE(0x40)===4,fin=s?d.readUInt32LE(0x4C):d.length,P=of.map((o,i)=>({t:d.toString('latin1',ini+16+4*c+4*i,ini+16+4*c+4*i+4),b:d.subarray(ini+o,ini+Math.min(tam,...of.filter(x=>x>o)))}));return{ini,c,P,cab:d.subarray(0,ini),pre:d.subarray(ini,ini+16),cola:d.subarray(fin),of,tam,fin}}
+function ondas(d){const seg=[0,1,2,3,4].map(k=>[d.readUInt32LE(12+8*k),d.readUInt32LE(16+8*k)]),n=d.readUInt32LE(seg[0][0]+4),f=[];for(let k=0;k<n;k++)f.push([0,1,2,3,4,5].map(q=>d.readUInt32LE(seg[1][0]+24*k+4*q)));return{d,seg,n,f,onda:k=>d.subarray(seg[4][0]+f[k][2],seg[4][0]+f[k][2]+f[k][3])}}
+const MIN=20,VAC=254,PROPIO=255;
+class Sal{constructor(){this.l=[]}u8(v){this.l.push(Buffer.from([v]))}u32(v){const b=Buffer.alloc(4);b.writeUInt32LE(v>>>0);this.l.push(b)}b(x){this.l.push(Buffer.from(x))}txt(s,n){const b=Buffer.alloc(n);b.write(s,'latin1');this.l.push(b)}fin(){return Buffer.concat(this.l)}}
+// trozos: [{s,p,b}] donde s es el archivo y p la parte
+function indice(tr){const T=new Map;tr.forEach((t,k)=>{for(let i=0;i+MIN<=t.b.length;i+=4){const h=t.b.toString('latin1',i,i+MIN);if(!T.has(h))T.set(h,[k,i])}});return T}
+function ops(d,tr,T,pref){const o=[];let i=0,lit=-1;const cierra=()=>{if(lit>=0){o.push([PROPIO,0,0,d.subarray(lit,i)]);lit=-1}};
+  while(i<d.length){let z=0;while(i+z<d.length&&!d[i+z])z++;if(z>=16||z&&i+z===d.length&&lit<0){cierra();o.push([VAC,0,0,z]);i+=z;continue}
+    let me=null;const prueba=(k,j)=>{const b=tr[k].b;let n=0;while(i+n<d.length&&j+n<b.length&&d[i+n]===b[j+n])n++;if(n>=MIN&&(!me||n>me[2]))me=[k,j,n]};
+    for(const k of pref||[])prueba(k,i);const u=o[o.length-1],w=u&&u[0]<VAC&&lit<0?u:o.slice().reverse().find(x=>x[0]<VAC);if(w&&w.fin!==undefined)prueba(w.k,w.fin+(i-w.dst));if(!me&&i+MIN<=d.length){const m=T.get(d.toString('latin1',i,i+MIN));if(m)prueba(m[0],m[1])}
+    if(me){cierra();const[k,j,n]=me,x=[tr[k].s,tr[k].p,j,n];x.k=k;x.fin=j+n;x.dst=i+n;o.push(x);i+=n}else{if(lit<0)lit=i;i++}}cierra();return o}
+function pon(s,l){s.u32(l.length);for(const[a,p,o,n]of l){s.u32(a|p<<8);if(a===PROPIO){s.u32(n.length);s.b(n)}else if(a===VAC)s.u32(n);else{s.u32(o);s.u32(n)}}}
+const propio=l=>l.reduce((a,x)=>a+(x[0]===PROPIO?x[3].length:0),0),VIS=['BIN','TPL','EFF','SMD','SMX','SHD','LIT','TEX','ETM','ITM'];
+function hacer(m){const dir=path.join(M,m),ini=fs.readFileSync(path.join(dir,'mapa.ini'),'latin1'),paq=+/^paquete\s*=\s*(\d+)/m.exec(ini)[1],z=paq.toString(16).padStart(3,'0'),F=[`St${z[0]}/r${z}.udas`,'St4/r400.udas','St4/r402.udas','St4/r403.udas','St4/r404.udas','St1/r101.udas','Etc/omake01.esl','Etc/omake02.esl'],nU=6;
+  for(const r of [z,'400','402','403','404','101'])for(const e of ['xsb','xwb'])F.push(`snd/room/st${r[0]}/r${r}.${e}`);for(const e of ['xsb','xwb'])F.push(`snd/foot/st${z[0]}/r${z}f.${e}`);
+  const D=F.map(f=>lee(f)),s=new Sal;s.txt('REC1',4);s.u32(F.length);F.forEach((f,i)=>{s.txt(f,40);s.u32(fnv(D[i]))});const A=['st4/r400.udas','st4/r400.xsb','st4/r400.xwb','st4/r400f.xsb','st4/r400f.xwb','etc/omake01.esl'].filter(f=>fs.existsSync(path.join(dir,f)));s.u32(A.length);let tot=0,inf=[];
+  // las partes de los .udas: 0 a 299 cada parte, 1000 la cabecera, 1001 la cola
+  const tr=[];for(let k=0;k<nU;k++){const U=udas(D[k]);U.P.forEach((p,i)=>tr.push({s:k,p:i,b:p.b,t:p.t}));tr.push({s:k,p:1000,b:U.cab},{s:k,p:1001,b:U.cola})}const T=indice(tr),th=[];for(let k=0;k<nU;k++){const U=udas(lee(F[k],JH));U.P.forEach((p,i)=>th.push({s:k,p:i,b:p.b,t:p.t}));th.push({s:k,p:1000,b:U.cab},{s:k,p:1001,b:U.cola})}let TH=null;if(tr.length!==th.length)throw Error('otras partes');const eq=(a,b)=>{const n=Math.min(a.length,b.length);return a.subarray(0,n).equals(b.subarray(0,n))&&a.subarray(n).every(x=>!x)&&b.subarray(n).every(x=>!x)};
+  for(const a of A){const d=fs.readFileSync(path.join(dir,a));s.txt(a,40);s.u32(d.length);s.u32(fnv(d));let mi=0;
+    if(a.endsWith('.udas')){s.u32(1);const U=udas(d),Z=udas(D[0]);const c=ops(U.cab,[],new Map);s.u32(U.ini);pon(s,c);mi+=propio(c);s.b(U.pre);s.u32(U.c);
+      let k=(16+8*U.c+31)/32|0;k*=32;U.P.forEach((p,i)=>{if(U.of[i]!==k)console.log('   orden raro',m,i,U.of[i],k);k+=(p.b.length+31>>5)*32;s.txt(p.t,4);const q=tr.findIndex(t=>t.t===p.t&&eq(t.b,p.b));if(q>=0){s.u32(tr[q].s|tr[q].p<<8);s.u32(p.b.length);s.u32(fnv(p.b));return}s.u32(0xFFFFFFFF);
+        const mismas=tr.map((t,q)=>[t,q]).filter(([t])=>t.t===p.t&&t.s<2).map(x=>x[1]),o=ops(p.b,tr,T,mismas),V=[[p.b,o]];if(o.some(x=>x[0]<VAC&&!eq(tr[x.k].b,th[x.k].b))){let b=p.b;const e=path.join(__dirname,'hd',m,p.t.slice(0,3)+'.bin');if(fs.existsSync(e))b=fs.readFileSync(e);const o2=ops(b,th,TH||(TH=indice(th)),mismas);V.push([b,o2]);inf.push('HD:'+p.t.slice(0,3)+' '+propio(o2))}
+        s.u32(V.length);for(const[b,l]of V){s.u32(b.length);s.u32(fnv(b));mi+=propio(l);pon(s,l)}});
+      if(U.tam!==k||U.fin!==U.ini+k&&d.readUInt32LE(0x40)===4)console.log('   medida rara',m,U.tam,k,U.fin,U.ini+k);{const pr=[tr.findIndex(t=>t.s===0&&t.p===1001)],o=ops(U.cola,tr,T,pr),V=[o];if(o.some(x=>x[0]<VAC&&!eq(tr[x.k].b,th[x.k].b)))V.push(ops(U.cola,th,TH||(TH=indice(th)),pr));s.u32(fnv(U.cola));s.u32(U.cola.length);s.u32(V.length);for(const l of V){mi+=propio(l);pon(s,l)}}}
+    else if(a==='st4/r400.xwb'){const W=ondas(d),B=nU+2,Q=F.map((f,i)=>/room.*xwb$/.test(f)?ondas(D[i]):null),z0=nU+3,n0=Q[z0].n;s.u32(2);s.u32(z0);s.u32(n0);s.u32(W.n-n0);for(let k=n0;k<W.n;k++){const o=W.onda(k);let hit=null;Q.forEach((q,i)=>{if(q&&!hit)for(let j=0;j<q.n;j++)if(q.f[j][3]===W.f[k][3]&&q.onda(j).equals(o)&&q.f[j].every((v,x)=>x===2||v===W.f[k][x])){hit=[i,j];break}});if(!hit)throw Error('onda '+k+' de '+m);s.u32(hit[0]);s.u32(hit[1])}}
+    else{s.u32(0);const t2=D.map((b,i)=>({s:i,p:0,b})).filter((t,i)=>path.extname(F[i])===path.extname(a)),o=ops(d,t2,indice(t2));mi+=propio(o);pon(s,o)}
+    tot+=mi;inf.push(path.basename(a)+' '+mi)}
+  const r=s.fin(),sal=path.join(S||M,m);fs.mkdirSync(sal,{recursive:true});fs.writeFileSync(path.join(sal,'receta.bin'),r);console.log(m,'zona',z,'receta',r.length,'propio',tot,'|',inf.join(', '))}
+for(const m of fs.readdirSync(M))if(fs.existsSync(path.join(M,m,'mapa.ini')))hacer(m);

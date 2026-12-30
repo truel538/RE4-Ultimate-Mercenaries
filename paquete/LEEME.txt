@@ -1,0 +1,36 @@
+RE4 ULTIMATE MERCENARIES 1.0
+
+QUÉ HACE FALTA
+1. Resident Evil 4 (2005) de Steam, versión 1.0.6. El launcher te dice cuál tienes, en la pestaña Juego. Con la 1.1.0 no funciona.
+2. re4_tweaks: https://github.com/nipkownix/re4_tweaks
+   Si usas el RE4 HD Project 1.1, ya lo tienes.
+3. Windows 10 u 11 de 64 bits.
+4. La historia terminada, para que aparezca Los Mercenarios.
+
+CÓMO SE INSTALA
+1. Descomprime toda la carpeta donde quieras, por ejemplo en C:\Juegos. No la pongas dentro de la carpeta del juego.
+2. Abre "RE4 Ultimate Mercenaries.exe".
+3. Si no encuentra el juego, elige su carpeta en la pestaña Juego.
+4. Pulsa Jugar. La primera vez tarda un poco, porque arma los mapas con tu propio juego.
+
+SI TENÍAS UNA VERSIÓN ANTERIOR
+Descomprime esta en una carpeta nueva. Tus personajes y mapas se pasan con Exportar e Importar, en los creadores.
+
+SI WINDOWS AVISA
+El mod no está firmado, así que Windows puede mostrar "Windows protegió su PC". No desactives el antivirus: si lo quita, avisa en la página del mod.
+
+QUÉ TRAE
+- 4 mapas nuevos: La cabaña, Cementerio, Galería y Laberinto.
+- 4 modos nuevos: Competencia, Carrera armamentística, Desafío y Debes morir.
+- Marcadores, modo foto (F9, o el stick derecho apretado) y creadores de personajes y de mapas.
+- No trae personajes agregados: se crean o se importan con el creador, desde el launcher.
+
+PARA QUITARLO
+Launcher, pestaña Juego, Quitar. Después borra esta carpeta. Desde Steam, el juego se abre siempre como el original.
+
+SI ALGO FALLA
+Launcher, pestaña Juego, Registro de la última partida. Adjunta ese archivo al reportar el error.
+
+CRÉDITOS
+re4_tweaks, de nipkow. RE4 HD Project, de Albert y Cris. Resident Evil 4 es de Capcom. Este mod no es oficial y no incluye archivos del juego.
+Es de código abierto (licencia MIT). Hecho con ayuda de inteligencia artificial. Las licencias de las letras y de Python están en THIRD-PARTY.txt.

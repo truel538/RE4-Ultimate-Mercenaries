@@ -1,0 +1,724 @@
+# Textos de las paginas en ingles. Izquierda: el texto en español tal cual esta en web\*.js. Derecha: en ingles
+# ---- creador de personajes
+Creador de personajes ||| Character creator
+Nombre ||| Name
+Modelo ||| Model
+Estilo y vida ||| Style and health
+Retrato e icono ||| Portrait and icon
+Maletín ||| Case
+Audios ||| Sounds
+Música ||| Music
+Listo ||| Done
+Compilar ||| Build
+El creador se apagó. Cierra esta ventana y ábrelo de nuevo desde el launcher. ||| The creator shut down. Close this window and open it again from the launcher.
+El programa se cerró. Ábrelo de nuevo desde el launcher. ||| The program closed. Open it again from the launcher.
+Algo falló. ||| Something went wrong.
+Guardando… ||| Saving…
+Guardado ||| Saved
+Tus personajes ||| Your characters
+Todo se guarda solo. ||| Everything is saved automatically.
+Crear personaje ||| Create character
+Personaje nuevo ||| New character
+Cuando termines, cierra esta ventana y pulsa Jugar en el launcher. ||| When you're done, close this window and click Play in the launcher.
+Cuando termines, compila y aparecen en Mercenarios. ||| When you're done, build them and they show up in The Mercenaries.
+Editar ||| Edit
+Duplicar ||| Duplicate
+Eliminar ||| Delete
+Sin retrato ||| No portrait
+Estilo de ||| Fights like
+Guardado, no está en el juego ||| Stored, not in the game
+Volver a poner ||| Put back
+Volver al launcher ||| Back to launcher
+Compilar y jugar ||| Build and play
+¿Eliminar a ||| Delete
+Se borra el personaje entero, con su modelo, sus fotos y sus audios. No se puede deshacer. ||| The whole character is deleted, with its model, pictures and sounds. This can't be undone.
+Si solo quieres que no aparezca en el juego, puedes quitarlo desde el launcher. ||| If you just don't want it in the game, you can turn it off in the launcher.
+Eliminando… ||| Deleting…
+se eliminó. ||| was deleted.
+Cancelar ||| Cancel
+Con el nombre se crean los carteles del menú y de la barra de vida. Después eliges el modelo y cómo se mueve. ||| The name is used for the labels in the menu and next to the health gauge. After that you pick the model and how it moves.
+Crear ||| Create
+Armando los carteles… ||| Making the labels…
+Atrás ||| Back
+Seguir: ||| Next:
+Los récords se guardan con el nombre: si lo cambias, empiezan de cero. ||| Records are saved under the name: if you change it, they start from zero.
+Así se va a leer ||| This is how it will look
+Nombre en la barra de vida ||| Name on the health gauge
+Nombre en el menú ||| Name in the menu
+Elige cómo se va a ver tu personaje. Puede ser un modelo 3D de internet o un mod ya hecho para Resident Evil 4. ||| Choose how your character will look. It can be a 3D model from the internet or an existing Resident Evil 4 mod.
+Modelo elegido ||| Current model
+Quitar modelo ||| Remove model
+Modelo que ya estaba ||| Model that was already here
+Modelo 3D convertido aquí ||| 3D model converted here
+Mod que reemplaza a ||| Mod that replaces
+Trae ||| It comes with
+versiones ||| versions
+Modificar modelo ||| Edit model
+Para modificarlo hace falta el archivo 3D que descargaste. Elígelo una vez y ya queda guardado. ||| To edit it you need the 3D file you downloaded. Pick it once and it stays saved.
+¿Dónde descargar modelos? ||| Where to download models?
+Páginas para buscar y qué archivos sirven ||| Sites to look in and which files work
+Un modelo 3D ||| A 3D model
+En ||| On
+hay miles de personajes gratis. Bájalo en formato ||| there are thousands of free characters. Download one as
+y Ultimate Mercenaries lo convierte para el juego. ||| and Ultimate Mercenaries converts it for the game.
+Los que mejor salen tienen dos brazos y dos piernas, están de pie y con los brazos separados del cuerpo. ||| The ones that work best have two arms and two legs, and are standing with their arms away from the body.
+Un mod ya hecho ||| An existing mod
+Son personajes que alguien ya preparó para Resident Evil 4. Comprueba que diga ||| These are characters someone already prepared for Resident Evil 4. Make sure it says
+o ||| or
+: los de la versión de 2007 y los del Remake no sirven. ||| : the ones for the 2007 version and for the Remake don't work.
+Qué archivos puedes usar ||| Which files you can use
+Modelo 3D. El más fácil: trae todo en un solo archivo. ||| 3D model. The easiest one: everything comes in a single file.
+Modelo 3D. Tiene que venir junto con sus texturas, en un comprimido o en una carpeta. ||| 3D model. It must come with its textures, in an archive or in a folder.
+ZIP, RAR o 7Z ||| ZIP, RAR or 7Z
+Mods de Resident Evil 4, tal como se bajan. También sirve la carpeta ya abierta. ||| Resident Evil 4 mods, just as you download them. The extracted folder works too.
+Cambiar el modelo ||| Change the model
+Elegir modelo ||| Choose a model
+Reemplaza al que tienes ahora ||| Replaces the one you have now
+Sube el archivo que descargaste ||| Add the file you downloaded
+Arrastra el archivo hasta aquí ||| Drag the file here
+GLB, FBX, ZIP, RAR, 7Z o una carpeta ||| GLB, FBX, ZIP, RAR, 7Z or a folder
+Elegir archivo ||| Choose file
+Elegir carpeta ||| Choose folder
+Si no eliges ninguno, se ve como ||| If you don't choose one, it looks like
+Tamaño en el juego ||| Size in game
+, el normal ||| , the normal size
+Comparación con el tamaño normal ||| Comparison with the normal size
+Reduce o agranda al personaje entero, con sus manos y sus armas. También cambia cómo se ve en el maletín. Si tapa la pantalla al apuntar, bájalo. ||| Shrinks or enlarges the whole character, hands and weapons included. It also changes how they look in the case. If it blocks the view when aiming, lower it.
+Modelo listo. ||| Model ready.
+Abriendo ||| Opening
+El FBX se abrió, pero no se encontró cuál es cada textura: va a salir de un solo color. ||| The FBX opened, but its textures couldn't be matched: it will come out in a single color.
+Este FBX no trae las texturas dentro. Suelta la carpeta entera o el comprimido, con las imágenes. ||| This FBX doesn't include its textures. Drop the whole folder or the archive, with the images.
+Ese formato no se puede abrir. Sirven GLB y FBX. En Sketchfab pulsa Download 3D Model y elige GLB. ||| That format can't be opened. GLB and FBX work. On Sketchfab click Download 3D Model and choose GLB.
+Tiene que ser un glb, fbx, zip, rar o 7z. ||| It must be a glb, fbx, zip, rar or 7z.
+Copiando ||| Copying
+Abriéndolo y buscando el modelo… ||| Opening it and looking for the model…
+No se pudo copiar el archivo. ||| The file couldn't be copied.
+No se encontró ningún modelo en esa carpeta. Tiene que traer un archivo que se llame algo como Em\\pl00.udas. ||| No model was found in that folder. It must contain a file named something like Em\\pl00.udas.
+Copiando la carpeta… ||| Copying the folder…
+Cambiando… ||| Changing…
+Abriendo el modelo… ||| Opening the model…
+Patada y suplex ||| Kick and suplex
+Movimientos de Leon ||| Leon's movements
+Su patada, sin suplex ||| Her kick, no suplex
+Camina y corre más suelta ||| Walks and runs more loosely
+Con el cuchillo, los movimientos de Ada ||| With the knife, Ada's movements
+Rompecuello y patada ||| Neck breaker and kick
+Se mueve igual que Leon ||| Moves just like Leon
+Patada doble y rodillazo ||| Double kick and knee strike
+Camina y corre como Leon ||| Walks and runs like Leon
+No transforma el brazo: eso es parte de su modelo ||| The arm doesn't transform: that's part of his model
+El golpe con la palma y la patada de Wesker ||| Wesker's palm strike and kick
+Elige de quién toma los ataques, los movimientos y la voz. Sirve para cualquier modelo y lo puedes cambiar cuando quieras. ||| Choose whose attacks, movements and voice it uses. It works with any model and you can change it whenever you want.
+Estilo ||| Style
+Al apuntar y al recargar se usan los movimientos de cada arma. ||| Aiming and reloading use each weapon's own movements.
+Vida máxima ||| Maximum health
+Medidor de vida ||| Health gauge
+Cuánto daño aguanta. 100 % es la vida normal de ||| How much damage it can take. 100 % is the normal health of
+, que es la base de este personaje. ||| , who is the base of this character.
+Elegido ||| Selected
+Este modelo trae su propia voz, así que se queda con esa. ||| This model has its own voice, so it keeps that one.
+Si no pones tus audios, habla con la voz del que elijas. ||| If you don't add your own sounds, it speaks with the voice of the one you choose.
+Cambiando el estilo… ||| Changing the style…
+Listo, ahora pelea como ||| Done, now it fights like
+, la normal ||| , the normal amount
+: aguanta más ||| : takes more hits
+: aguanta menos ||| : takes fewer hits
+Arrastra ||| Drag
+desde una carpeta de tu PC. ||| from a folder on your PC.
+Suelta uno solo por vez. ||| Drop just one at a time.
+Poner una imagen ||| Add an image
+Suelta aquí una imagen ||| Drop an image here
+Quitarlo del retrato ||| Make it from the portrait
+Se abren en Photopea las dos fotos a la vez. Pon las tuyas encima, tapa lo que no quieras y pulsa Guardar: vuelven solas a su lugar. Si ya las tienes hechas, arrástralas encima de cada una. ||| Both pictures open in Photopea at the same time. Put yours on top, cover what you don't want and click Save: they go back to their place by themselves. If you already have them ready, drag them onto each one.
+Editar en Photopea ||| Edit in Photopea
+Pantalla de resultados ||| Results screen
+Sale del retrato, con los colores del personaje. ||| Made from the portrait, with the character's colors.
+Retrato del menú ||| Menu portrait
+Icono ||| Icon
+Se crea automáticamente cuando esté el retrato ||| It's made automatically once there's a portrait
+Eso no es una imagen. ||| That isn't an image.
+Preparando… ||| Getting ready…
+la imagen ||| the image
+Retrato e icono están en dos pestañas arriba. Arrastra tus fotos ahí dentro; quedan como una capa nueva. ||| Portrait and icon are in two tabs at the top. Drag your pictures in; they become a new layer.
+Salir sin guardar ||| Leave without saving
+Abriendo… ||| Opening…
+Photopea no contesta. Comprueba que tengas internet y prueba de nuevo. ||| Photopea isn't responding. Check your internet connection and try again.
+Guardar y volver ||| Save and go back
+No se encontraron el retrato ni el icono abiertos en Photopea. ||| The portrait and the icon aren't open in Photopea.
+Arrastra lo que quieras que lleve. Tú eliges qué va y dónde; Ultimate Mercenaries equilibra las mejoras y las balas. ||| Drag in whatever you want it to carry. You choose what goes in and where; Ultimate Mercenaries balances the upgrades and ammo.
+o clic derecho para girar · doble clic o arrastrar fuera para quitar ||| or right click to rotate · double click or drag outside to remove
+Ordenar automáticamente ||| Auto arrange
+Vaciar ||| Empty
+Balance ||| Balance
+Todo junto no se puede ordenar mejor que como está. ||| It can't be arranged better than it is now.
+Potencia ||| Firepower
+Velocidad ||| Firing speed
+Recarga ||| Reload speed
+Pon al menos un arma. ||| Add at least one weapon.
+no lleva ||| has no
+de repuesto. Los enemigos también sueltan. ||| to spare. Enemies still drop some.
+no sirve sin su arma. ||| is useless without its weapon.
+Ninguna de sus armas usa ||| None of its weapons use
+Bajar ||| Lower
+Subir ||| Raise
+Arma ||| Weapon
+En la mano ||| In hand
+Balas que entran ||| Capacity
+Se calcula solo según lo que lleva. Si pulsas un número, queda como tú lo pongas. ||| Calculated from what it carries. If you change a number, it stays the way you set it.
+Balance puesto a mano. ||| Balance set by hand.
+Volver al automático ||| Back to automatic
+Empezar con ||| Start with
+Fija ||| Fixed
+No tiene mejoras ||| No upgrades
+Lo que dice ||| What it says
+Golpes de ||| Attacks from
+La partida ||| The match
+Pulsa Grabar, habla y pulsa ||| Click Record, speak and press
+para terminar, o arrastra un audio encima de la línea. Con las dos barras eliges qué parte suena; si el audio es largo, acércate con la rueda del mouse y arrastra el fondo para moverte. Cada acción suena una sola vez: si pones el tuyo, reemplaza al del modelo. ||| to finish, or drag an audio file onto the row. The two handles choose which part plays; if it's a long one, zoom in with the mouse wheel and drag the background to move around. Each action plays a single sound: yours replaces the model's.
+Tuyo ||| Yours
+Viene con el modelo ||| Comes with the model
+Voz original de ||| Original voice of
+Queda el sonido del juego ||| Keeps the game's sound
+Sin voz: no suena nada ||| No voice: nothing plays
+Usar un archivo ||| Use a file
+Grabar de nuevo ||| Record again
+Grabar ||| Record
+Escuchar ||| Listen
+Ver la siguiente ||| See the next one
+Volver al del modelo ||| Back to the model's
+Borrar ||| Delete
+Terminar (Enter) ||| Finish (Enter)
+Primero termina la grabación. ||| Finish the recording first.
+el audio ||| the sound
+Suena durante la partida y se repite sola. Si no eliges ninguna, queda la original. ||| Plays during the match and loops. If you don't choose one, the original stays.
+Elegir MP3 ||| Choose MP3
+Tiene su propia música. ||| It has its own music.
+Quitar ||| Remove
+Para cambiarla, suelta otro MP3. ||| To change it, drop another MP3.
+Suelta aquí el MP3. ||| Drop the MP3 here.
+Tiene que ser un MP3, WAV o WMA. ||| It must be an MP3, WAV or WMA.
+Copiando… ||| Copying…
+el MP3 ||| the MP3
+No se pudieron cambiar los movimientos. ||| The movements couldn't be changed.
+Ya está todo guardado. Puedes cerrar esta ventana. ||| Everything is saved. You can close this window.
+Ya está todo guardado. ||| Everything is saved.
+Ver todos los personajes ||| See all characters
+Falta algo ||| Something is missing
+está listo ||| is ready
+Vuelve al launcher y pulsa Jugar. ||| Go back to the launcher and click Play.
+Sin eso no aparece en el juego. ||| Without that it won't show up in the game.
+Está guardado aparte. Vuelve a ponerlo desde la lista de personajes. ||| It's stored separately. Put it back from the character list.
+Ir al maletín ||| Go to the case
+Pasa al juego a todos estos personajes juntos. Los originales no se tocan. ||| Sends all these characters to the game together. The original ones aren't touched.
+Compilar y abrir el juego ||| Build and start the game
+Solo compilar ||| Just build
+Todavía no hay ninguno. ||| There are none yet.
+Sin eso no puede jugar. ||| Without that it can't be played.
+Volver a tus personajes ||| Back to your characters
+Volver ||| Back
+Compilando… ||| Building…
+Listo. Se está abriendo el juego. ||| Done. The game is starting.
+Listo. Ya están en el juego. ||| Done. They are in the game now.
+de ||| of
+# ---- audio
+No se pudo leer ese audio. Prueba con WAV, MP3 u OGG. ||| That audio couldn't be read. Try WAV, MP3 or OGG.
+No se escuchó nada. Comprueba qué micrófono está usando el navegador. ||| Nothing was heard. Check which microphone the browser is using.
+No se pudo leer ese audio. ||| That audio couldn't be read.
+Donde empieza ||| Where it starts
+Donde termina ||| Where it ends
+Acercar ||| Zoom in
+Alejar ||| Zoom out
+Acercar a la parte elegida ||| Zoom to the chosen part
+Ver el audio entero ||| See the whole sound
+Todo ||| All
+No hay ningún micrófono conectado. ||| No microphone is connected.
+El navegador no tiene permiso para usar el micrófono. Pulsa el ícono al lado de la dirección, arriba, y permítelo. ||| The browser isn't allowed to use the microphone. Click the icon next to the address, at the top, and allow it.
+# ---- modelos
+Un archivo del juego está dañado. ||| A game file is damaged.
+El modelo quedó muy pesado. Redúcele los polígonos y prueba de nuevo. ||| The model came out too heavy. Reduce its polygons and try again.
+Demasiadas combinaciones de huesos. ||| Too many bone combinations.
+El archivo de este personaje no es el esperado. ||| This character's file isn't the expected one.
+Los movimientos del juego no son los esperados. ||| The game's movements aren't the expected ones.
+Un movimiento del juego no es el esperado. ||| One of the game's movements isn't as expected.
+El arma ||| Weapon
+del juego no es la esperada. ||| from the game isn't as expected.
+Ese archivo no es un .glb. En Sketchfab elige el que dice GLB. ||| That file isn't a .glb. On Sketchfab choose the one that says GLB.
+Ese .glb viene comprimido (Draco) y no se puede abrir. Bájalo de nuevo desde Sketchfab, en formato GLB. ||| That .glb is compressed (Draco) and can't be opened. Download it again from Sketchfab, in GLB format.
+Ese archivo no tiene ningún modelo dentro. ||| That file has no model inside.
+El modelo está vacío. ||| The model is empty.
+Este FBX es del tipo de texto, que es muy viejo. Busca el mismo modelo en GLB. ||| This FBX is the text type, which is very old. Look for the same model in GLB.
+Ese archivo no es un FBX que se pueda abrir. ||| That file isn't an FBX that can be opened.
+Ese FBX tiene algo desconocido. ||| That FBX has something unknown in it.
+Una textura TGA no se pudo abrir. ||| A TGA texture couldn't be opened.
+Ese FBX no trae ningún modelo. ||| That FBX has no model.
+La textura ||| The texture
+está en un formato que no se puede abrir. Conviértela a PNG. ||| is in a format that can't be opened. Convert it to PNG.
+Sin material ||| No material
+Ese FBX no trae ninguna malla. ||| That FBX has no mesh.
+quedaron raros: revisa esos puntos. ||| came out odd: check those points.
+son cortos en el modelo. En el juego quedan más largos, porque se mueve como Leon. ||| are short on the model. In game they look longer, because it moves like Leon.
+Los brazos ||| The arms
+Las piernas ||| The legs
+Las mangas son anchas: la mano sale de dentro de la manga. ||| The sleeves are wide: the hand comes out from inside the sleeve.
+No se pudo leer una de las imágenes del modelo: esa parte queda gris. ||| One of the model's images couldn't be read: that part stays gray.
+Una parte del modelo está pintada sin imágenes y puede salir de un solo color. ||| Part of the model is painted without images and may come out in a single color.
+Parte ||| Part
+No se pudo convertir ese modelo ( ||| That model couldn't be converted (
+Esta zona no trae modelo. ||| This area has no model.
+No se pudo leer esa imagen. ||| That image couldn't be read.
+Mentón ||| Chin
+Base del cuello ||| Base of the neck
+Hombro ||| Shoulder
+Codo ||| Elbow
+Muñeca ||| Wrist
+Cadera ||| Hip
+Rodilla ||| Knee
+Tobillo ||| Ankle
+izquierdo ||| (left)
+derecho ||| (right)
+Este navegador no puede mostrar 3D. Prueba con Chrome o Edge. ||| This browser can't show 3D. Try Chrome or Edge.
+Algo falló al convertir: ||| Something went wrong while converting:
+Marca las articulaciones ||| Mark the joints
+Arrastra cada uno hasta el centro de su articulación. ||| Drag each one to the middle of its joint.
+Pasa el mouse por un punto para ver qué es. ||| Hover over a point to see what it is.
+Mover los dos lados juntos ||| Move both sides together
+Tiene que estar de frente y de pie ||| It must be facing you and standing
+Girarlo ||| Turn it
+Está acostado: levantarlo ||| Lying down: stand it up
+Puntos de nuevo ||| Redo the points
+Ver cómo queda ||| See the result
+Este modelo trae huesos, así que los puntos ya salen de ahí. Comprueba que estén bien. ||| This model has bones, so the points come from there. Check that they are right.
+Los puntos se pusieron de forma aproximada. ||| The points were placed by eye.
+Pose del modelo ||| Model pose
+De reposo ||| Rest pose
+Como vino ||| As it came
+La de reposo es de frente y con los brazos separados. Es la que mejor se mueve en el juego. ||| The rest pose faces forward with the arms apart. It's the one that moves best in the game.
+Quitar partes ( ||| Remove parts (
+Desmarca lo que no sea del personaje, como el piso o un arma. ||| Untick anything that isn't the character, like the floor or a weapon.
+Un segundo… ||| One second…
+Tiene que quedar al menos una parte. ||| At least one part has to stay.
+Ajustándolo… ||| Adjusting it…
+Así queda ||| This is the result
+Arrastra para girarlo y usa la rueda para acercarte. Lo que cambies aquí se ve al momento. ||| Drag to turn it and use the wheel to zoom. Whatever you change here shows right away.
+Vista del personaje ||| Character view
+La línea marca la altura de Leon. ||| The line marks Leon's height.
+Cuerpo ||| Body
+Manos ||| Hands
+Color de piel ||| Skin color
+Ponerle guantes sin dedos ||| Give it fingerless gloves
+Los dedos quedan con el color de la piel. ||| The fingers keep the skin color.
+Color del guante ||| Glove color
+Mangas ||| Sleeves
+Automático ||| Automatic
+Dejarlas anchas, como en el modelo ||| Keep them wide, as on the model
+Afinarlas hasta la muñeca ||| Narrow them down to the wrist
+Este modelo tiene algo ancho en la muñeca. Anchas: la mano sale de dentro. Afinadas: queda pegado a la mano. ||| This model has something wide at the wrist. Wide: the hand comes out from inside. Narrow: it fits tight to the hand.
+Quieto ||| Standing
+Caminar ||| Walk
+Apuntar ||| Aim
+Agacharse ||| Crouch
+Altura ||| Height
+Cabeza ||| Head
+Es un personaje de bloques, así que se armó por partes y no hace falta marcar puntos. Las manos son los puños del modelo. ||| It's a blocky character, so it was put together in parts and there's no need to mark points. The hands are the model's fists.
+Tomar el color del modelo ||| Use the model's color
+Guardar cambios ||| Save changes
+Usar este modelo ||| Use this model
+Marcar puntos a mano ||| Mark points by hand
+Corregir puntos ||| Fix the points
+Actualizando… ||| Updating…
+Ver el cuerpo entero ||| See the whole body
+Ver las manos de cerca ||| See the hands up close
+El modelo quedó listo, pero no se pudo guardar el archivo original para modificarlo después. ||| The model is ready, but the original file couldn't be saved for editing later.
+Cambios guardados. ||| Changes saved.
+Modelo listo. Ahora elige cómo se mueve. ||| Model ready. Now choose how it moves.
+Preparando tus ajustes… ||| Preparing your settings…
+# ---- maletin
+, columna ||| , column
+, fila ||| , row
+La lleva en la mano ||| Carried in hand
+No cabe: no queda lugar para ||| It doesn't fit: there's no room for
+Aquí no cabe girado. Muévelo a un lugar con más espacio. ||| It doesn't fit rotated here. Move it somewhere with more room.
+Ahí ya hay algo. ||| There's already something there.
+# ---- cosas del juego
+Escopeta ||| Shotgun
+Antidisturbios ||| Riot Gun
+Rifle semiautomático ||| Rifle (semi-auto)
+Lanzaminas ||| Mine Thrower
+Lanzacohetes ||| Rocket Launcher
+TMP de HUNK ||| HUNK's TMP
+Escopeta de Ada ||| Ada's shotgun
+Arco de Krauser ||| Krauser's bow
+Ballesta de Ada ||| Ada's crossbow
+Balas de pistola ||| Handgun ammo
+Cartuchos de escopeta ||| Shotgun shells
+Balas de rifle ||| Rifle ammo
+Balas de TMP ||| TMP ammo
+Balas de Magnum ||| Magnum ammo
+Balas de Handcannon ||| Handcannon ammo
+Balas de Chicago ||| Chicago ammo
+Minas ||| Mine-Darts
+Flechas ||| Arrows
+Flechas de ballesta ||| Crossbow bolts
+Culata de Red9 ||| Red9 stock
+Culata de TMP ||| TMP stock
+Mira de rifle ||| Rifle scope
+Mira de semiauto. ||| Semi-auto scope
+Mira de lanzaminas ||| Mine Thrower scope
+Granada ||| Hand Grenade
+Incendiaria ||| Incendiary
+Cegadora ||| Flash Grenade
+Spray ||| First Aid Spray
+Hierba verde ||| Green Herb
+Hierba roja ||| Red Herb
+Hierba amarilla ||| Yellow Herb
+Verde + verde ||| Green + green
+Verde x3 ||| Green x3
+Verde + roja ||| Green + red
+Verde + amarilla ||| Green + yellow
+V + R + amarilla ||| G + R + yellow
+Roja + amarilla ||| Red + yellow
+Huevo blanco ||| White egg
+Huevo marrón ||| Brown egg
+Huevo de oro ||| Gold egg
+Perca americana ||| Black Bass
+Mira infrarroja ||| Infrared scope
+Silenciador ||| Silencer
+Más curas ||| More healing items
+Perca americana grande ||| Black Bass (L)
+Pistola ||| Handgun
+Arco ||| Bow
+Ballesta ||| Crossbow
+Pistolas ||| Handguns
+Escopetas ||| Shotguns
+Rifles y automáticas ||| Rifles and automatics
+Pesadas ||| Heavy weapons
+De otros personajes ||| From other characters
+Accesorios ||| Attachments
+Municiones ||| Ammo
+Granadas ||| Grenades
+Curas ||| Healing
+Huevos y pescado ||| Eggs and fish
+Cuando te golpean ||| When you get hit
+También suena una vez si te quemas. ||| Also plays once if you catch fire.
+Cuando te atrapan ||| When you get grabbed
+Un ganado o un jefe te tiene atrapado. ||| A Ganado or a boss is holding you.
+Cuando te matan ||| When you die
+Cuando te queda poca vida ||| When your health is low
+Una vez, al bajar del 25 %. Vuelve a sonar si te curas y bajas de nuevo. ||| Once, when you drop below 25 %. It plays again if you heal and drop back down.
+Cuando te curas ||| When you heal
+Con un spray, una hierba o lo que sea. ||| With a spray, an herb or anything else.
+Cuando haces un headshot ||| When you get a headshot
+Cuando lanzas una granada ||| When you throw a grenade
+Las tres clases de granada. ||| All three kinds of grenade.
+Cuando haces una racha ||| When you get a combo
+Cada 10 muertes seguidas, con menos de 8 segundos entre una y otra y sin que te golpeen. ||| Every 10 kills in a row, less than 8 seconds apart and without getting hit.
+Cuando matas a un jefe ||| When you kill a boss
+Los de la motosierra, el garrador y J.J. ||| The chainsaw ones, the Garrador and J.J.
+Cuando empieza la partida ||| When the match starts
+También si reinicias o continúas. ||| Also when you restart or continue.
+Cuando recoges un reloj ||| When you pick up a time bonus
+Los de 30, 60 y 90 segundos. ||| The 30, 60 and 90 second ones.
+Cuando queda poco tiempo ||| When time is running out
+A los 30 segundos, cuando el reloj se pone rojo. ||| At 30 seconds, when the clock turns red.
+Cuando se acaba el tiempo ||| When time is up
+Patada ||| Kick
+Patada 1 ||| Kick 1
+Con el enemigo de frente. ||| With the enemy facing you.
+Patada 2 ||| Kick 2
+La otra. Si la dejas vacía, suena la 1. ||| The other one. If you leave it empty, number 1 plays.
+Rompecuello ||| Neck breaker
+Patada doble ||| Double kick
+Rodillazo ||| Knee strike
+Con el enemigo de rodillas. ||| With the enemy kneeling.
+Golpe con la palma ||| Palm strike
+La más grande. Hace falta una cuenta gratis para descargar. ||| The biggest one. You need a free account to download.
+Mods de kreed ||| Mods by kreed
+Jill, Kasumi y otros personajes muy bien hechos. ||| Jill, Kasumi and other very well made characters.
+Foro Resident Evil Modding ||| Resident Evil Modding forum
+Sección de modelos UHD. Evita los enlaces que pasan por Adfly. ||| UHD models section. Avoid links that go through Adfly.
+# ---- creador de mapas
+Creador de mapas ||| Map creator
+No se pudo leer la zona. ||| The area couldn't be read.
+Extrayendo el modelo del juego… ||| Getting the model from the game…
+Armando la zona en 3D… ||| Building the area in 3D…
+No se pudo armar esta zona en 3D. Puedes seguir con el plano. ||| This area couldn't be built in 3D. You can keep using the plan.
+Este navegador no puede mostrar 3D. Puedes seguir con el plano. ||| This browser can't show 3D. You can keep using the plan.
+Mapa ||| Map
+Enemigos ||| Enemies
+Nombre y foto ||| Name and picture
+Cartuchos ||| Shells
+Aldeanos ||| Villagers
+Los del pueblo, con hachas, hoces y antorchas. ||| The ones from the village, with axes, sickles and torches.
+Monjes ||| Zealots
+Los del castillo, con guadañas, escudos y ballestas. ||| The ones from the castle, with scythes, shields and crossbows.
+Soldados ||| Soldiers
+Los de la isla, con garrotes, porras eléctricas y escudos. ||| The ones from the island, with clubs, stun rods and shields.
+Soldados de Waterworld ||| Waterworld soldiers
+Los del cuarto mapa original. ||| The ones from the fourth original map.
+El de la motosierra y la bolsa en la cabeza. ||| The one with the chainsaw and the sack on his head.
+Hermanas de la motosierra ||| Chainsaw sisters
+Aguantan mucho y matan de un golpe. ||| Very tough, and they kill in one hit.
+Ciego y con garras. Se guía por el ruido. ||| Blind, with claws. He follows the noise.
+El gigante de la ametralladora. ||| The big guy with the machine gun.
+Súper Salvador ||| Super Salvador
+Motosierra doble. El más duro de todos. ||| Double chainsaw. The toughest of them all.
+Necesita lugar abierto y techo alto. Sale de uno en uno. ||| Needs open space and a high ceiling. One at a time.
+Verdugo ||| Verdugo
+El guardián de Salazar. Rápido y muy duro. Sale de uno en uno. ||| Salazar's guard. Fast and very tough. One at a time.
+Méndez ||| Mendez
+Transformado, como en el cobertizo. Sale de uno en uno. ||| Transformed, as in the barn. One at a time.
+Regenerador ||| Regenerator
+El de la isla. Salen hasta dos a la vez. ||| The one from the island. Up to two at a time.
+El regenerador con púas. Comparte el cupo de dos con él. ||| The spiked Regenerator. It shares the limit of two with him.
+Krauser mutado ||| Mutated Krauser
+Con el brazo transformado. Sale de uno en uno. ||| With the transformed arm. One at a time.
+El monstruo de la isla, It. Necesita lugar abierto. Sale de uno en uno. ||| The creature from the island, "It". Needs open space. One at a time.
+Armaduras ||| Armors
+Las del castillo, con hacha y espada. ||| The ones from the castle, with axe and sword.
+Plagas ||| Plagas
+Los parásitos sueltos, que saltan. ||| The loose parasites that jump.
+Los perros infectados. ||| The infected dogs.
+Los insectos del castillo. ||| The insects from the castle.
+No cabe: ya usas los ||| It doesn't fit: you're already using all
+lugares. ||| slots.
+No cabe: es muy pesado para sumarlo a los que elegiste. ||| It doesn't fit: it's too heavy to add to the ones you chose.
+Cambios sin guardar ||| Unsaved changes
+No se pudo abrir ese archivo del juego. ||| That game file couldn't be opened.
+Extrayendo la zona del juego… ||| Getting the area from the game…
+¿Guardar los cambios? ||| Save the changes?
+tiene cambios sin guardar. ||| has unsaved changes.
+Guardar y salir ||| Save and leave
+Sin foto ||| No picture
+Mover antes ||| Move earlier
+Mover después ||| Move later
+Tus mapas ||| Your maps
+En este orden salen en el menú, cuatro por página. Cuando termines, vuelve al launcher y pulsa Jugar. ||| This is their order in the menu, four per page. When you're done, go back to the launcher and click Play.
+Crear mapa ||| Create map
+Mapa nuevo ||| New map
+Duplicando… ||| Duplicating…
+Listo, la copia se llama ||| Done, the copy is called
+¿Eliminar el mapa ||| Delete the map
+Se borra el mapa entero, con su foto. No se puede deshacer. ||| The whole map is deleted, with its picture. This can't be undone.
+¿Dónde quieres jugar? ||| Where do you want to play?
+Son las zonas de la historia. Al elegir una, Ultimate Mercenaries la prepara entera, lista para jugar, y después mueves lo que quieras. ||| These are the areas from the story. When you pick one, Ultimate Mercenaries sets it up completely, ready to play, and then you can move anything you want.
+Buscar una zona ||| Search for an area
+No hay ninguna zona con ese nombre. ||| There's no area with that name.
+Midiendo la zona… ||| Measuring the area…
+Reloj de ||| Time bonus:
+Cofre de bonus ||| Bonus chest
+Tiempo y puntos ||| Time and points
+Reloj de 30 s ||| Time bonus 30 s
+Reloj de 60 s ||| Time bonus 60 s
+Reloj de 90 s ||| Time bonus 90 s
+Lugar de enemigos ||| Enemy spot
+Paredes ||| Walls
+Pared invisible ||| Invisible wall
+Curas y granadas ||| Healing and grenades
+Balas ||| Ammo
+Armas ||| Weapons
+Armas de otros personajes ||| Weapons from other characters
+No caben más de ||| You can't put more than
+cosas dentro. ||| things inside.
+Midiendo de nuevo… ||| Measuring again…
+Ahí no hay piso donde ponerlo. ||| There's no floor to put it on.
+relojes ||| time bonuses
+cofres ||| chests
+lugares de enemigos ||| enemy spots
+cosas en total ||| things in total
+Pulsa dónde empieza la pared y después dónde termina. Esc para salir. ||| Click where the wall starts and then where it ends. Esc to stop.
+Pulsa el lugar donde va: ||| Click where it goes:
+. Puede ser el piso, encima de una mesa o dentro de un +. Esc para salir. ||| . It can be the floor, on top of a table or inside a +. Esc to stop.
+W A S D para moverte y E Q para subir y bajar. Arrastra para mirar, y con Shift vas más rápido. ||| W A S D to move and E Q to go up and down. Drag to look around, and hold Shift to go faster.
+Arrastra de una punta a la otra para trazar la pared. Esc para terminar. ||| Drag from one end to the other to draw the wall. Esc to finish.
+Pulsa el plano para poner: ||| Click the plan to place:
+. Esc para terminar. ||| . Esc to finish.
+Arrastra las cosas para moverlas. Con la rueda acercas, y arrastrando el fondo te mueves. ||| Drag things to move them. Use the wheel to zoom, and drag the background to move around.
+Vista ||| View
+Plano ||| Plan
+Ir al inicio ||| Go to the start
+Plano de ||| Plan of
+Ver todo ||| See all
+Se llega caminando ||| Can be reached on foot
+No se llega ||| Can't be reached
+Caja o barril ||| Crate or barrel
+Se abre ||| Opens
+Ahí no hay dónde apoyarlo. Prueba con el piso o encima de un mueble. ||| There's nothing to rest it on there. Try the floor or the top of some furniture.
+Ahí no cabe un enemigo de pie. Pulsa un lugar del piso. ||| An enemy can't stand there. Click a spot on the floor.
+Abriendo la zona en 3D… ||| Opening the area in 3D…
+No se encontraron las imágenes de esta zona, así que se ve en gris. Aun así puedes crear el mapa. ||| The images of this area weren't found, so it shows in gray. You can still make the map.
+Menos ||| Less
+Más ||| More
+Aquí no se puede llegar desde donde empiezas. ||| This can't be reached from where you start.
+Quitar ||| Remove
+Suma este tiempo al recogerlo. ||| Adds this time when picked up.
+Durante 30 segundos cada baja suma más puntos. ||| For 30 seconds each kill is worth more points.
+Viene cargada. Si no cabe en el maletín, el juego deja hacerle lugar. ||| It comes loaded. If it doesn't fit in the case, the game lets you make room.
+balas ||| rounds
+De aquí salen enemigos cuando no estás cerca, a más de 8 metros. ||| Enemies come out of here when you aren't near, more than 8 meters away.
+Quién sale de aquí ||| Who comes out of here
+Cualquiera de los elegidos ||| Any of the chosen ones
+Ese enemigo está apagado en el paso Enemigos: de aquí no sale nadie. ||| That enemy is off in the Enemies step: no one comes out of here.
+Un cofre, armario o maletín que se abre ||| A chest, cabinet or case that opens
+Algo que se rompe ||| Something that breaks
+, y dentro está esto. Para cambiarlo, arrastra otra cosa encima. ||| , with this inside. To change it, drag something else onto it.
+Está vacío ||| It's empty
+. Arrastra algo de la izquierda hasta el + y queda dentro. ||| . Drag something from the left onto the + to put it inside.
+No la cruza nadie: ni tú ni ellos. Sirve para reducir la zona o tapar un lugar. Arrastra las puntas rojas para cambiarla ||| No one can cross it: not you, not them. Use it to make the area smaller or block a spot. Drag the red ends to change it
+, o el centro para moverla entera ||| , or the middle to move the whole thing
+Donde empiezas ||| Where you start
+Arrastra el punto rojo para elegir hacia dónde miras. ||| Drag the red dot to choose which way you face.
+Hacia dónde mira ||| Facing
+Reja o compuerta ||| Gate
+Puerta ||| Door
+Quitada: el paso está siempre abierto. ||| Removed: the way is always open.
+En la historia se abre con un evento, así que aquí queda cerrada siempre. Déjala solo si quieres tapar el paso. ||| In the story it opens with an event, so here it always stays closed. Keep it only if you want to block the way.
+Está como en la historia. Si queda atascada o te molesta, quítala. ||| It's as in the story. If it gets stuck or bothers you, remove it.
+Volver a ponerla ||| Put it back
+Quitar la reja ||| Remove the gate
+Quitar la puerta ||| Remove the door
+Objeto de la historia ||| Story object
+Adorno ||| Decoration
+objeto de la historia ||| story object
+Quitar: ||| Remove:
+Quitado: en el mapa no va a estar. ||| Removed: it won't be on the map.
+Aparece al empezar la partida. Si te molesta, quítalo: también se va lo que no dejaba pasar. ||| It appears when the match starts. If it bothers you, remove it: whatever blocked the way goes with it.
+Es parte de la zona. Si te molesta, quítalo. ||| It's part of the area. If it bothers you, remove it.
+Volver a ponerlo ||| Put it back
+Relojes ||| Time bonuses
+Cofres de bonus ||| Bonus chests
+Objetos ||| Items
+Lugares de enemigos ||| Enemy spots
+Se puede caminar ||| Walkable
+Armado ||| Setup
+Deshacer ||| Undo
+Repartir automáticamente ||| Auto place
+Repartir automáticamente vuelve a poner relojes, cofres, objetos y enemigos desde donde empiezas. ||| Auto place puts time bonuses, chests, items and enemies again, based on where you start.
+La zona ||| The area
+Seguir: Enemigos ||| Next: Enemies
+Con algo dentro ||| With something inside
+Pisos ||| Floors
+Hasta qué altura se ve ||| How high you can see
+Bájala para quitar los techos y ver el interior. ||| Lower it to remove the roofs and see inside.
+Bájala para ver y poner cosas en los pisos de abajo. ||| Lower it to see and place things on the lower floors.
+Quitar todas las puertas ||| Remove all doors
+y rejas ||| and gates
+Esta zona no tiene puertas en el interior. ||| This area has no doors inside.
+No dejar saltar hacia abajo ||| Don't allow jumping down
+Quitar las escaleras de mano ||| Remove the ladders
+Repartiendo… ||| Placing…
+Pocos ||| Few
+Muchos ||| Many
+Uno cada 30 ||| One every 30
+Uno cada 20 ||| One every 20
+Uno cada 10 ||| One every 10
+Personalizado ||| Custom
+Uno cada ||| One every
+de 5 a 100 ||| 5 to 100
+Puedes mezclar los que quieras, hasta llenar los lugares. Si activas varios, salen intercalados. ||| Mix as many as you like until the slots are full. If you turn on several, they come out mixed.
+Lugares usados: ||| Slots used:
+Los de una misma familia ocupan un solo lugar: Aldeanos, Dr. Salvador y Hermanas; Monjes y Garrador; Soldados y J.J.; Waterworld y Súper Salvador; Regenerador e Iron Maiden. ||| Those from the same family take a single slot: Villagers, Dr. Salvador and Sisters; Zealots and Garrador; Soldiers and J.J.; Waterworld and Super Salvador; Regenerator and Iron Maiden.
+Comunes ||| Common
+Jefes ||| Bosses
+De la historia ||| From the story
+Son nuevos y están en pruebas. ||| New and still being tested.
+Enemigos a la vez ||| Enemies at once
+Con 10 funciona bien. Con más, el juego puede ir lento. ||| 10 works well. With more, the game may slow down.
+Vida de los enemigos ||| Enemy health
+100 % es la normal. ||| 100 % is normal.
+Son demasiados: no caben en la memoria del juego. Quita alguno. ||| Too many: they don't fit in the game's memory. Remove one.
+Llegaste al límite. Para poner otro, quita alguno. ||| You've reached the limit. To add another, remove one.
+Queda lugar solo para algunos: los otros pesan demasiado para la memoria del juego. ||| There's only room for some: the others are too heavy for the game's memory.
+El juego aguanta hasta 4 tipos distintos por mapa, y menos si son muy pesados. ||| The game can handle up to 4 different types per map, and fewer if they are very heavy.
+Segundos por medallón azul ||| Seconds per blue medallion
+Esta zona tiene ||| This area has
+Quita alguno primero. ||| Remove one first.
+Es lo que se ve en el menú de Mercenarios al elegir el mapa. ||| This is what you see in the Mercenaries menu when choosing the map.
+Foto ||| Picture
+Usar el plano ||| Use the plan
+También puedes arrastrar una captura arriba. En Steam se hace una con F12 mientras juegas. ||| You can also drag a screenshot onto it. In Steam, F12 takes one while you play.
+Foto del mapa ||| Map picture
+Armando el mapa… ||| Building the map…
+Ultimate Mercenaries lo revisa y lo guarda. ||| Ultimate Mercenaries checks it and saves it.
+Revisando… ||| Checking…
+Elige al menos un tipo de enemigo. ||| Choose at least one type of enemy.
+, con ||| , with
+relojes y ||| time bonuses and
+cofres de bonus. ||| bonus chests.
+Guardar mapa ||| Save map
+Volver al plano ||| Back to the plan
+, de a ||| , up to
+, desde ||| at once, from
+ya está guardado ||| is saved
+Vuelve al launcher y pulsa Jugar. Lo vas a encontrar en Mercenarios, en las páginas de mapas agregados. Si el juego está abierto, ciérralo primero. ||| Go back to the launcher and click Play. You'll find it in The Mercenaries, on the added maps pages. If the game is running, close it first.
+Seguir editando ||| Keep editing
+Ver todos los mapas ||| See all maps
+Guardado. En el launcher, pulsa Jugar. ||| Saved. In the launcher, click Play.
+Probar en el juego ||| Test in game
+Probar ||| Test
+Abre el juego y entra solo a este mapa. El tiempo no corre y no se guardan récords. ||| Starts the game and goes straight to this map. Time doesn't run and no records are saved.
+Personaje ||| Character
+Con enemigos ||| With enemies
+Guardar y probar ||| Save and test
+Pasándolo al juego… ||| Sending it to the game…
+Abriendo el juego. No toques nada: entra solo al mapa. ||| Starting the game. Don't touch anything: it goes to the map by itself.
+en la mano ||| in hand
+en 3D ||| in 3D
+. Muévelo con las flechas. ||| . Move it with the arrow keys.
+Nombre en español ||| Name in Spanish
+Nombre en inglés ||| Name in English
+Sale el que corresponda al idioma del juego. Si dejas uno vacío, se usa el otro en los dos. ||| The game shows the one that matches its language. If you leave one empty, the other is used for both.
+Preparando los objetos… ||| Preparing the items…
+Ultimate Mercenaries saca sus fotos de tu juego. Se hace una sola vez. ||| Ultimate Mercenaries takes their pictures from your game. This only happens once.
+No se pudieron preparar los objetos. ||| The items couldn't be prepared.
+Comprueba que el juego esté bien instalado. Puedes seguir, pero los objetos no se verán. ||| Make sure the game is installed correctly. You can go on, but the items won't be visible.
+Seguir ||| Continue
+Empieza por el nombre, o importa uno ya hecho ||| Start with the name, or import a finished one
+Empieza por la zona, o importa uno ya hecho ||| Start with the area, or import a finished one
+Exportar ||| Export
+Exportar a ||| Export
+Importar ||| Import
+Importando… ||| Importing…
+Preparando el archivo… ||| Preparing the file…
+Leyendo el archivo… ||| Reading the file…
+Pesa ||| Size:
+Se guarda en un ZIP con su modelo, sus fotos, sus sonidos y su música, tal como están. Para usarlo en otra PC, se importa desde este creador. Antes de publicarlo, comprueba que tengas permiso para compartir todo lo que lleva. ||| It is saved as a ZIP with its model, pictures, sounds and music, exactly as they are. To use it on another PC, import it from this creator. Before publishing it, make sure you have permission to share everything in it.
+Se guarda en un ZIP con el plano, los nombres y la foto, sin archivos del juego. Para usarlo en otra PC, se importa desde este creador y se arma con el juego de esa PC. ||| It is saved as a ZIP with the layout, the names and the picture, without any game files. To use it on another PC, import it from this creator and it gets built with the game on that PC.
+ya está entre tus personajes. ||| is now among your characters.
+ya está entre tus mapas. ||| is now among your maps.
+Windows no dejó guardar ahí. Prueba en otra carpeta. ||| Windows didn't allow saving there. Try another folder.
+No se pudo guardar el archivo. Prueba en otra carpeta. ||| The file couldn't be saved. Try another folder.
+Elegir dónde guardarlo ||| Choose where to save it
+Listo: ||| Done:
+quedó en Descargas. ||| is in Downloads.
+Listo: se guardó ||| Done: saved
+Elige un archivo ZIP exportado desde Ultimate Mercenaries. ||| Choose a ZIP file exported from Ultimate Mercenaries.
+Leon (original) ||| Leon (original)
+Elige la imagen de cada parte ||| Choose the image for each part
+Este modelo no dice qué imagen va en cada lugar. En cada fila, elige el recuadro que se ve bien. ||| This model doesn't say which image goes where. In each row, choose the box that looks right.
+Dar vuelta las imágenes ||| Flip the images
+Si en ninguna fila hay un recuadro que se vea bien, prueba con esta opción. ||| If no box looks right in any row, try this option.
+Continuar sin elegir todas ||| Continue without choosing all
+Ver entero ||| Show all
+Usa la rueda para acercarte y arrastra el fondo para moverte. ||| Use the wheel to zoom in and drag the background to move around.
+El volumen se ajusta solo: en el juego todos tus audios suenan tan fuerte como las voces originales. Al volver a abrir el creador, de cada audio queda la parte elegida y 5 segundos a cada lado, para que ocupe menos. ||| The volume adjusts itself: in the game, all your sounds play as loud as the original voices. The next time the creator is opened, only the chosen part of each audio and 5 seconds on each side are kept, so it takes up less space.
+El volumen se ajusta solo: en el juego suena tan fuerte como los temas originales de Mercenarios. ||| The volume adjusts itself: in the game it plays as loud as the original Mercenaries themes.
+La flecha verde marca hacia dónde miras. Arrastra el círculo de su punta para girar, o usa esta barra. Para cambiarlo de lugar, arrastra la figura. ||| The green arrow shows which way you face. Drag the circle at its tip to turn, or use this slider. To move the starting point, drag the figure.
+Cosas a las que no se llega caminando: ||| Things that can't be reached on foot:
+. En el mapa están marcadas con un signo de exclamación. ||| . They're marked with an exclamation mark on the map.
+Lugares de enemigos que no conectan caminando con tu salida: ||| Enemy spots with no walking path to your starting point:
+. Puede que no te alcancen. En el mapa están marcados con un signo de exclamación. ||| . They may not reach you. They're marked with an exclamation mark on the map.
+Jefe para Desafío y Debes morir ||| Boss for Challenge and You Must Die
+Este mapa no tiene ningún jefe, y esos dos modos necesitan uno. El que elijas aparece solo ahí: en los otros modos el mapa queda igual. ||| This map has no bosses, and those two modes need one. The one you choose appears only there: in the other modes the map stays the same.
+Quién aparece ||| Who appears
+Jefe en Desafío y Debes morir: ||| Boss in Challenge and You Must Die:
+El mapa ya usa los cuatro lugares. En esos dos modos no aparece este grupo, para dejarle el suyo al jefe: ||| The map already uses all four slots. In those two modes this group doesn't appear, to leave its slot to the boss:
+Cuando respira agitado ||| When breathing heavily
+Al quedarse quieto con poca vida. ||| When standing still with low health.
+Cuando hace fuerza ||| When making an effort
+Al esquivar, soltarse y otros esfuerzos. Si la dejas vacía, suena la de Patada. ||| When dodging, breaking free and other efforts. If you leave it empty, the Kick one plays.
+Suena la de Patada ||| The Kick one plays
+No suena: el personaje ya tiene voz propia ||| Silent: the character already has its own voice
+Se quitó una pieza lisa que tapaba los ojos. Si hacía falta, vuelve a marcarla en Quitar partes. ||| A plain piece covering the eyes was removed. If it was needed, check it again under Remove parts.
+Pelo ||| Hair
+Rehacer la transparencia ||| Rebuild the transparency
+Este modelo perdió los huecos entre mechones y se rehicieron. Si lo ves raro, desmárcalo. ||| This model lost the gaps between hair strands and they were rebuilt. If it looks odd, uncheck it.

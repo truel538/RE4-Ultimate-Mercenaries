@@ -1,0 +1,70 @@
+# RE4 Ultimate Mercenaries
+
+[Español](README.es.md)
+
+A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds maps, game modes, your own characters, and the tools to create them. It works with the original game and with the RE4 HD Project 1.1.
+
+## What it adds
+
+- **4 maps**: The cabin, Graveyard, Gallery and Hedge Maze, built from areas of the story.
+- **4 modes**: Competition, Weapon Race, Challenge and You Must Die.
+- **Character creator**: model, weapons, stats, voices, music and menu pictures.
+- **Map creator**: pick an area of the game, place enemies, clocks and items on a 3D view, and play it.
+- **Records**, **photo mode** (F9) and controller support.
+- English and Spanish.
+
+## Requirements
+
+- Resident Evil 4 (2005) on Steam, **version 1.0.6** (1.1.0 is not supported)
+- [re4_tweaks](https://github.com/nipkownix/re4_tweaks) (already part of the HD Project)
+- 64-bit Windows 10 or 11
+- The story completed, so The Mercenaries is unlocked
+
+## Install
+
+Download the release package, not this source code. Extract it outside the game folder, open `RE4 Ultimate Mercenaries.exe` and click **Play**.
+
+## No game files
+
+This repository and the release contain no Capcom files and nothing from the HD Project. Each map ships as a small recipe (`receta.bin`) that says which parts to take from the player's own game. The launcher builds the map from it. The menu and map pictures (`foto.png`, `portada.jpg`) are screenshots.
+
+## Repository layout
+
+| Folder | What it is |
+| --- | --- |
+| `mod/` | The mod itself: `X3DAudio1_7.dll`, 32-bit C++ without the standard library |
+| `launcher/` | The launcher: 64-bit C++, Windows API only |
+| `creador/` | Character and map creators: a local Python server and web pages |
+| `creador/zonas/` | Turns an area of the story into a Mercenaries map |
+| `mapas/` | The 4 maps, plus the menu signs in `_comun` |
+| `recetas/` | Makes `receta.bin` from a finished map |
+| `herramientas/`, `logo/` | Scripts that draw the menu signs and the icon, and trim the bundled Python |
+| `paquete/` | Text files that go in the release |
+
+Code comments are in Spanish.
+
+## Build
+
+On Linux with `clang`, `lld`, `llvm` and `node`:
+
+```
+./armar.sh path/to/embedded-python
+```
+
+The result is `salida/RE4 Ultimate Mercenaries`. The argument is a folder made with `herramientas/python_incluido.py` from the official Python 3.13 for Windows. Without it, everything is built except the bundled Python, which the creators need.
+
+## Reporting a problem
+
+Launcher, **Game** tab, **Log of the last session**. Attach that file and say whether you use the original game or the HD Project.
+
+## Credits
+
+- nipkow and contributors, for [re4_tweaks](https://github.com/nipkownix/re4_tweaks)
+- Albert and Cris, for the [RE4 HD Project](https://www.re4hd.com)
+- Fonts and other components: [THIRD-PARTY.txt](THIRD-PARTY.txt)
+
+Most of the code was written with the help of artificial intelligence (Claude).
+
+## License
+
+[MIT](LICENSE). Resident Evil 4 belongs to Capcom. This is an unofficial mod, not affiliated with or endorsed by Capcom.
