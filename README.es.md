@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+![Wesker rodeado de enemigos en el Laberinto](capturas/portada.jpg)
+
 Un mod hecho por fans para **Los Mercenarios** de Resident Evil 4 (2005, Steam). Agrega mapas, modos de juego, tus propios personajes y las herramientas para crearlos. Funciona con el juego original y con el RE4 HD Project 1.1.
 
 ## Qué agrega
@@ -12,6 +14,15 @@ Un mod hecho por fans para **Los Mercenarios** de Resident Evil 4 (2005, Steam).
 - **Creador de mapas**: eliges una zona del juego, colocas enemigos, relojes y objetos en 3D, y la juegas.
 - **Marcadores**, **modo foto** (F9) y soporte para control.
 - Español e inglés.
+
+## Capturas
+
+| | |
+| --- | --- |
+| ![Los modos nuevos en el menú principal](capturas/menu.jpg)<br>Los modos nuevos en el menú principal | ![Laberinto](capturas/laberinto.jpg)<br>Laberinto |
+| ![Cementerio, en modo foto](capturas/cementerio.jpg)<br>Cementerio, en modo foto | ![Creador de mapas](capturas/creador_de_mapas.jpg)<br>Creador de mapas |
+
+![El launcher](capturas/launcher.png)
 
 ## Qué hace falta
 
@@ -27,7 +38,7 @@ Descarga el paquete publicado, no este código. Descomprímelo fuera de la carpe
 
 ## Sin archivos del juego
 
-Ni este repositorio ni el paquete llevan archivos de Capcom ni del HD Project. Cada mapa se reparte como una receta chica (`receta.bin`) que dice qué partes tomar del juego de cada uno, y el launcher lo arma. Las fotos de los mapas (`foto.png`, `portada.jpg`) son capturas de pantalla.
+Ni este repositorio ni el paquete llevan archivos de Capcom ni del HD Project. Cada mapa se reparte como una receta chica (`receta.bin`) que dice qué partes tomar del juego de cada uno, y el launcher lo arma. Las fotos de los mapas (`foto.png`, `portada.jpg`) y las de `capturas/` son capturas de pantalla.
 
 ## Qué hay en cada carpeta
 

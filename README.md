@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+![Wesker surrounded by enemies in the Hedge Maze](capturas/portada.jpg)
+
 A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds maps, game modes, your own characters, and the tools to create them. It works with the original game and with the RE4 HD Project 1.1.
 
 ## What it adds
@@ -12,6 +14,15 @@ A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds
 - **Map creator**: pick an area of the game, place enemies, clocks and items on a 3D view, and play it.
 - **Records**, **photo mode** (F9) and controller support.
 - English and Spanish.
+
+## Screenshots
+
+| | |
+| --- | --- |
+| ![The new modes in the main menu](capturas/menu.jpg)<br>The new modes in the main menu | ![Hedge Maze](capturas/laberinto.jpg)<br>Hedge Maze |
+| ![Graveyard, in photo mode](capturas/cementerio.jpg)<br>Graveyard, in photo mode | ![Map creator](capturas/creador_de_mapas.jpg)<br>Map creator |
+
+![The launcher](capturas/launcher.png)
 
 ## Requirements
 
@@ -27,7 +38,7 @@ Download the release package, not this source code. Extract it outside the game 
 
 ## No game files
 
-This repository and the release contain no Capcom files and nothing from the HD Project. Each map ships as a small recipe (`receta.bin`) that says which parts to take from the player's own game. The launcher builds the map from it. The menu and map pictures (`foto.png`, `portada.jpg`) are screenshots.
+This repository and the release contain no Capcom files and nothing from the HD Project. Each map ships as a small recipe (`receta.bin`) that says which parts to take from the player's own game. The launcher builds the map from it. The menu and map pictures (`foto.png`, `portada.jpg`) and the ones in `capturas/` are screenshots.
 
 ## Repository layout
 
