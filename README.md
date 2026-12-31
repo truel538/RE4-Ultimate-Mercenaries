@@ -6,6 +6,10 @@
 
 A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds maps, game modes, your own characters, and the tools to create them. It works with the original game and with the RE4 HD Project 1.1.
 
+### [⬇ Download the latest version](https://github.com/truel538/RE4-Ultimate-Mercenaries/releases/latest)
+
+Free, in English and Spanish. Get the `.zip` file, not "Source code".
+
 ## What it adds
 
 - **4 maps**: The cabin, Graveyard, Gallery and Hedge Maze, built from areas of the story.
@@ -34,7 +38,7 @@ A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds
 
 ## Install
 
-Download the release package, not this source code. Extract it outside the game folder, open `RE4 Ultimate Mercenaries.exe` and click **Play**.
+Download the `.zip` file from the [latest release](https://github.com/truel538/RE4-Ultimate-Mercenaries/releases/latest), not "Source code". Extract it outside the game folder, open `RE4 Ultimate Mercenaries.exe` and click **Play**.
 
 ## No game files
 
