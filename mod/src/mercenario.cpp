@@ -806,8 +806,8 @@ extern "C" void __cdecl hk_mapaIni(){
     u8* G=*(u8**)a_pG; u8* sala=*(u8**)(G+0x40); u32 t[27]; memset(t,0,sizeof t); logx("map: starting, pieces ",*(u32*)sala);
     if(*(u32*)sala<=PIEZA_FINAL){ logs("map: this is not the expected file"); ((void(__cdecl*)())a_mapaIni)(); return; }
     arranque(sala);
-    // los personajes del juego que no son Leon solo saben usar sus armas: en lugar de un arma encuentran un spray
-    if(carrera()||desafio()||(!playing()&&G[0x4FC8]>=2)) for(u32 i=0;i<64;i++){ u8* b=((u8*(__cdecl*)(u32))(0x401D84+g_delta))(0x80|i); if(b&&b[0x35]==3&&(esArma(*(u16*)(b+0x78))||esAccesorio(*(u16*)(b+0x78)))){ *(u16*)(b+0x78)=5; *(u16*)(b+0x7C)=0; } }
+    // en la carrera y el desafio las armas se ganan: en lugar de las del mapa hay un spray
+    if(carrera()||desafio()) for(u32 i=0;i<64;i++){ u8* b=((u8*(__cdecl*)(u32))(0x401D84+g_delta))(0x80|i); if(b&&b[0x35]==3&&(esArma(*(u16*)(b+0x78))||esAccesorio(*(u16*)(b+0x78)))){ *(u16*)(b+0x78)=5; *(u16*)(b+0x7C)=0; } }
     memcpy(t,SALIDA,12); *(float*)&t[4]=g_giro; t[7]=(u32)sala+*(u32*)(sala+0x10+4*PIEZA_FINAL); t[8]=0x7530; t[9]=1;
     for(u32 i=0;i<4;i++) t[10+i]=2+i;                  // textos, en el orden que usa el mapa del pueblo
     t[14]=(*(u8**)a_pSys)[0xB]?15:6; for(u32 i=0;i<8;i++) t[15+i]=7+i;
@@ -933,14 +933,14 @@ static bool nativa(u32 w){                             // tabla de archivos de a
 // Las especiales de cada personaje: la TMP de HUNK, el arco de Krauser, y la ballesta y la escopeta de Ada. Traen sus propios modelos y
 // movimientos, asi que se carga siempre el archivo de su dueno. "tabla": 1 Ada, 2 HUNK, 3 Krauser
 static const struct{ u8 item,tipo,tabla; } ESP[]={{62,0xB,2},{82,0x1C,3},{16,0x30,1},{71,7,1}};
-static bool flechas(u32 item); static bool leerPasos();
+static bool flechas(u32 item); static bool leerPasos(); static bool cohete();
 static u32 deQuien(u32 item,u32 w){                    // 0: Leon; si no, uno mas que el lugar de la tabla
     u32 pl=(*(u8**)a_pG)[0x4FC8]; if(armas()&&pl!=1) for(int i=0;i<4;i++) if(ESP[i].item==item&&ESP[i].tipo==w) return ESP[i].tabla;
     return pl<2||pl>5||!nativa(w)||(armas()&&esDeLeon(item,w,pl))?0:pl-1; }
 static u32 g_clave=0xFFFFFFFF; extern "C" u32 g_fte; u32 g_fte=0;
 extern "C" void __cdecl fuenteArma(u32 w){
     u32 item=*(u16*)(0xC6D764+g_delta); g_fte=deQuien(item,w); g_clave=g_fte<<8|w; u32 pl=(*(u8**)a_pG)[0x4FC8];
-    if(pl>=2&&pl<=5&&!g_fte) logx("Leon's weapon: ",w); if(armas()&&(w==0x1C||w==0x30)&&g_fte) if(!flechas(w)) logs("ERROR: no arrow model"); if((g_fte>=2||pl==3||pl==5)&&!leerPasos()) logs("ERROR: no knife moves"); }
+    if(pl>=2&&pl<=5&&!g_fte) logx("Leon's weapon: ",w); if(armas()&&(w==0x1C||w==0x30)&&g_fte) if(!flechas(w)) logs("ERROR: no arrow model"); if(w==0xD&&!cohete()) logs("ERROR: no rocket launcher model"); if((g_fte>=2||pl==3||pl==5)&&!leerPasos()) logs("ERROR: no knife moves"); }
 u32 j_6adcfe,j_6addb2;
 extern "C" __declspec(naked) void st_wepLoad(){ __asm {
     pushad
@@ -1043,7 +1043,8 @@ static bool manoAjena(const u8* b){                    // distancia de la muneca
     return true;
 }
 extern "C" const u8* __cdecl manoAda(const u8* b,u32 izq){
-    if(!armas()||!b) return b; bool chico=(u32)b<0x10000; if(!chico&&!manoAjena(b)) return b;
+    if(!armas()||!b) return b; bool chico=(u32)b<0x10000; if(!chico&&!manoAjena(b)){      // al soltar el lanzacohetes se pide la pieza 14, que en Leon es la derecha y en Ada una izquierda
+        const u8* p=*(const u8**)(*(u8**)a_pG+0x50); return !izq&&vertices(b)[0]>0?p+((const u32*)(p+0x10))[13]:b; }
     const u8* pl=*(const u8**)(*(u8**)a_pG+0x50); const u32* t=(const u32*)(pl+0x10);
     if(izq) return pl+t[15];
     const u8* g=pl+t[19];                              // los modelos de kreed traen aca la derecha empunando; en la Ada original es otra izquierda
@@ -1195,6 +1196,26 @@ static bool flechas(u32 w){
     u8* tp=g_fle[2]; u32 a=*(u32*)(tp+0x14+8); if(a>=(u32)tp) a-=(u32)tp; if(a<0x40){ *(u32*)(tp+a)=w==0x1C?0x02000028:0x02000050; *(u32*)(tp+a+4)=2; }
     *(u32*)(pl+0x224)=(u32)(g_fle[w==0x1C?0:1]-pl); *(u32*)(pl+0x228)=(u32)(tp-pl); *(u32*)(pl+0x230)=(u32)(g_fle[3]-pl); return true;
 }
+// El lanzacohetes, el cohete y su movimiento (piezas 110 a 114) y la tapa que salta al disparar (118 y 119) solo estan en los archivos de Leon y HUNK.
+// En los demas algunos de esos lugares estan vacios (sin nombre) y apuntan a otra cosa: el juego se cerraba. Se copian del archivo de Leon, con la
+// textura pedida como la del cuchillo
+static const u8 COH[7]={110,111,112,113,114,118,119}; static u8* g_coh=0; static u32 g_cohO[7]; static u32* g_cohD[3]; static u32 g_cohI[3];
+static bool cohete(){
+    u8* pl=*(u8**)(*(u8**)a_pG+0x50); if(!pl||*(u32*)pl<121||*(u32*)pl>400) return false; u32 c=*(u32*)pl; u32* x=(u32*)(pl+16); bool falta=false;
+    for(int i=0;i<7;i++) if(!x[c+COH[i]]) falta=true; if(!falta) return true;
+    if(!g_coh){
+        u32 n=0; u8* b=(u8*)leerJuego("\\Em\\pl00.udas",&n); if(!b) return false; u8* d=b+*(u32*)(b+0x2C); const u32* o=(const u32*)(d+16); u8* m=0; u32 t=0;
+        bool ok=d<b+n-0x1000&&*(u32*)d>=130&&*(u32*)d<200&&(u32)(d-b)+o[120]<=n; if(ok) for(int i=110;i<120;i++) if(o[i]>=o[i+1]) ok=false;
+        if(ok){ t=o[120]-o[110]; ok=t<0x80000&&esBin(d+o[110])&&esTpl(d+o[111])&&esTpl(d+o[113])&&esBin(d+o[114])&&esBin(d+o[118])&&esTpl(d+o[119]); }
+        if(ok) m=(u8*)VirtualAlloc(0,t+64,0x3000,4);
+        if(m){ memcpy(m,d+o[110],t); int k=0; for(int i=0;i<7;i++){ g_cohO[i]=o[COH[i]]-o[110]; if(i!=1&&i!=3&&i!=6) continue;
+                for(u32 j=g_cohO[i];j+8<=o[COH[i]+1]-o[110];j+=4) if(*(u32*)(m+j)==0x01000000&&k<3){ g_cohD[k]=(u32*)(m+j); g_cohI[k++]=*(u32*)(m+j+4); break; } }
+            if(k==3) g_coh=m; }
+        freeB(b); if(!g_coh) return false; logs("rocket launcher: ready");
+    }
+    for(int i=0;i<3;i++){ g_cohD[i][0]=0x4300F0FE; g_cohD[i][1]=g_cohI[i]; } for(int i=0;i<7;i++) if(!x[c+COH[i]]) x[COH[i]]=(u32)(g_coh+g_cohO[i]-pl);
+    ((void(__cdecl*)(u32,u32))(0x403EEF+g_delta))(0x4300F0FE,0); return true;
+}
 static bool cajaPropia(u32 id,u32* bin,u32* tpl){
     for(int i=0;i<NCAJA;i++){
         Caja& c=g_caja[i]; if(c.id!=id) continue;
@@ -1250,7 +1271,7 @@ static int modoPose(u32 w){                            // 0: la suya, 1: la de L
     if(nativa(w)) return 0;
     const u8* g=*(u8**)a_pG; u32 pl=g[0x4FC8]; w&=0xFFFF; if((pl!=2&&pl!=3)||w==0||(w>0x12&&w!=0x21&&w!=0x2E)) return 2;
     const u8* a=*(const u8**)(g+0x50); if(!a) return 2;
-    return w!=0xD||!esBin(a+((const u32*)a)[4+113])?1:2; // el lanzacohetes usa piezas que la Ada original no trae
+    return w!=0xD||(!esBin(a+((const u32*)a)[4+113])&&(!g_coh||a+((const u32*)a)[4+113]!=g_coh+g_cohO[3]))?1:2; // el lanzacohetes usa piezas que la Ada original no trae
 }
 static bool caja(const u8* b,float* m){                // medidas; solo manos sueltas (lejos del cuerpo)
     if(!esBin(b)) return false; u32 n=*(const u16*)(b+0x38); if(n<300) return false; const float* v=vertices(b);
