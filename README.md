@@ -2,9 +2,11 @@
 
 [Español](README.es.md)
 
-![Wesker surrounded by enemies in the Hedge Maze](capturas/portada.jpg)
+[![Wesker surrounded by enemies in the Hedge Maze](capturas/portada.jpg)](https://youtu.be/aYszTq_ms2Y)
 
 A fan-made mod for **The Mercenaries** in Resident Evil 4 (2005, Steam). It adds maps, game modes, your own characters, and the tools to create them. It works with the original game and with the RE4 HD Project 1.1.
+
+### [▶ Watch the trailer](https://youtu.be/aYszTq_ms2Y)
 
 ### [⬇ Download the latest version](https://github.com/truel538/RE4-Ultimate-Mercenaries/releases/latest)
 

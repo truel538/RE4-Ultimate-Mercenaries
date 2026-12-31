@@ -2,9 +2,11 @@
 
 [English](README.md)
 
-![Wesker rodeado de enemigos en el Laberinto](capturas/portada.jpg)
+[![Wesker rodeado de enemigos en el Laberinto](capturas/portada.jpg)](https://youtu.be/aYszTq_ms2Y)
 
 Un mod hecho por fans para **Los Mercenarios** de Resident Evil 4 (2005, Steam). Agrega mapas, modos de juego, tus propios personajes y las herramientas para crearlos. Funciona con el juego original y con el RE4 HD Project 1.1.
+
+### [▶ Ver el tráiler](https://youtu.be/aYszTq_ms2Y)
 
 ### [⬇ Descargar la última versión](https://github.com/truel538/RE4-Ultimate-Mercenaries/releases/latest)
 
